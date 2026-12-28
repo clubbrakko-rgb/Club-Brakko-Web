@@ -160,6 +160,16 @@ data = [
             {"name": "Combo 5", "items": [
                 {"name": "Masaje Relajante + Spa de Manos y Pies", "cash": "83.000", "list": "Consultar", "time": "--", "best": False}
             ]}
+        ]},
+        {"columns": [
+            {"name": "Combo 7", "items": [
+                {"name": "Higiene Facial con Ozonoterapia + Masajes Podales", "cash": "72.000", "list": "Consultar", "time": "--", "best": False}
+            ]}
+        ]},
+        {"columns": [
+            {"name": "Combo 9", "items": [
+                {"name": "Lifting de Pestañas + Masajes Podales", "cash": "62.000", "list": "Consultar", "time": "--", "best": False}
+            ]}
         ]}
     ]},
     {"tab": "actividades", "title": "Nuestras Actividades", "categories": [

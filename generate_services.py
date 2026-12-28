@@ -148,9 +148,8 @@ data = [
                 {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]},
-        {"name": "Brakko Experience 🥇", "items": [
-            {"name": "Higiene Facial + Reflexología", "cash": "90.000", "list": "Consultar", "time": "--", "best": False},
-            {"name": "Higiene Facial Profunda + Reflexología + Perfilado de Cejas", "cash": "106.000", "list": "Consultar", "time": "--", "best": False}
+        {"name": "Combo 3", "items": [
+            {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "Consultar", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "actividades", "title": "Nuestras Actividades", "categories": [

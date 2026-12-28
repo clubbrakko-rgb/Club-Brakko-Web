@@ -1229,12 +1229,31 @@
                                     <div class="line"></div>
                                 </div>
                                 <div class="service-card">
-                                    <div class="service-name">Masaje Premium (90 min.)</div>
+                                    <div class="service-name">Sesion de Reiki + Pendulo + Visualizaciones</div>
                                     
                                     <div class="service-details-row">
                                         <div class="service-duration"></div>
                                         <div class="service-prices">
-                                            <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                            <div class="price-cash">$62.000 <span>Efectivo</span></div>
+                                            <div class="price-list">Consultar <span>Lista</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="service-grid combo-pair-grid">
+                            <div class="combo-column">
+                                <div class="category-header">
+                                    <h3>Combo 5</h3>
+                                    <div class="line"></div>
+                                </div>
+                                <div class="service-card">
+                                    <div class="service-name">Masaje Relajante + Spa de Manos y Pies</div>
+                                    
+                                    <div class="service-details-row">
+                                        <div class="service-duration"></div>
+                                        <div class="service-prices">
+                                            <div class="price-cash">$83.000 <span>Efectivo</span></div>
                                             <div class="price-list">Consultar <span>Lista</span></div>
                                         </div>
                                     </div>

@@ -153,7 +153,12 @@ data = [
                 {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "Consultar", "time": "--", "best": False}
             ]},
             {"name": "Combo 4", "items": [
-                {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Sesion de Reiki + Pendulo + Visualizaciones", "cash": "62.000", "list": "Consultar", "time": "--", "best": False}
+            ]}
+        ]},
+        {"columns": [
+            {"name": "Combo 5", "items": [
+                {"name": "Masaje Relajante + Spa de Manos y Pies", "cash": "83.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]}
     ]},

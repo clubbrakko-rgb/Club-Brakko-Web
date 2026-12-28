@@ -366,6 +366,22 @@ h1, h2, h3, h4 {
     gap: 20px;
 }
 
+.combo-pair-grid {
+    align-items: stretch;
+}
+
+.combo-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.combo-column .service-card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
 .service-card {
     padding: 20px;
     border: 1px solid #eee;

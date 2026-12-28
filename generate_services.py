@@ -140,11 +140,13 @@ data = [
         ]}
     ]},
     {"tab": "gift-cards", "title": "Gift Cards", "categories": [
-        {"name": "Combo 1", "items": [
-            {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
-        ]},
-        {"name": "Combo 2", "items": [
-            {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
+        {"columns": [
+            {"name": "Combo 1", "items": [
+                {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
+            ]},
+            {"name": "Combo 2", "items": [
+                {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
+            ]}
         ]},
         {"name": "Brakko Experience 🥇", "items": [
             {"name": "Higiene Facial + Reflexología", "cash": "90.000", "list": "Consultar", "time": "--", "best": False},
@@ -182,11 +184,46 @@ html += """                </div>
                 <div class="menu-content">
 """
 
+def render_card(item, indent="                            "):
+    best = ' best-seller' if item.get("best", False) else ''
+    cash = f'${item["cash"]}' if item["cash"] != 'Consultar' else 'Consultar'
+    list_val = f'${item["list"]}' if item.get("list", "Consultar") != 'Consultar' else 'Consultar'
+    list_price = f'{list_val} <span>Lista</span>' if item.get("list", "") != '' else ''
+    time_icon = f'<i class="far fa-clock"></i> {item["time"]}' if item.get("time", "--") != '--' else ''
+    desc_html = f'<div class="service-desc">{item["desc"]}</div>' if item.get("desc") else ''
+    inner = indent + "    "
+    return f"""{indent}<div class="service-card{best}">
+{inner}<div class="service-name">{item["name"]}</div>
+{inner}{desc_html}
+{inner}<div class="service-details-row">
+{inner}    <div class="service-duration">{time_icon}</div>
+{inner}    <div class="service-prices">
+{inner}        <div class="price-cash">{cash} <span>{ "Efectivo" if cash != "Consultar" else ""}</span></div>
+{inner}        {f'<div class="price-list">{list_price}</div>' if list_price else ''}
+{inner}    </div>
+{inner}</div>
+{indent}</div>
+"""
+
 for i, tab in enumerate(data):
     active = ' active' if i == 0 else ''
     html += f'                    <div class="menu-category{active}" id="{tab["tab"]}">\n'
     
     for cat in tab["categories"]:
+        if "columns" in cat:
+            html += '                        <div class="service-grid combo-pair-grid">\n'
+            for col in cat["columns"]:
+                html += f"""                            <div class="combo-column">
+                                <div class="category-header">
+                                    <h3>{col["name"]}</h3>
+                                    <div class="line"></div>
+                                </div>
+"""
+                for item in col["items"]:
+                    html += render_card(item, "                                ")
+                html += "                            </div>\n"
+            html += "                        </div><br>\n"
+            continue
         html += f"""                        <div class="category-header">
                             <h3>{cat["name"]}</h3>
                             <div class="line"></div>
@@ -194,27 +231,7 @@ for i, tab in enumerate(data):
                         <div class="service-grid">
 """
         for item in cat["items"]:
-            best = ' best-seller' if item.get("best", False) else ''
-            
-            cash = f'${item["cash"]}' if item["cash"] != 'Consultar' else 'Consultar'
-            list_val = f'${item["list"]}' if item.get("list", "Consultar") != 'Consultar' else 'Consultar'
-            list_price = f'{list_val} <span>Lista</span>' if item.get("list", "") != '' else ''
-            time_icon = f'<i class="far fa-clock"></i> {item["time"]}' if item.get("time", "--") != '--' else ''
-            
-            desc_html = f'<div class="service-desc">{item["desc"]}</div>' if item.get("desc") else ''
-            
-            html += f"""                            <div class="service-card{best}">
-                                <div class="service-name">{item["name"]}</div>
-                                {desc_html}
-                                <div class="service-details-row">
-                                    <div class="service-duration">{time_icon}</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">{cash} <span>{ "Efectivo" if cash != "Consultar" else ""}</span></div>
-                                        {f'<div class="price-list">{list_price}</div>' if list_price else ''}
-                                    </div>
-                                </div>
-                            </div>
-"""
+            html += render_card(item)
         html += "                        </div><br>\n"
     html += "                    </div>\n"
 

@@ -175,6 +175,9 @@ data = [
         {"columns": [
             {"name": "Combo 9", "items": [
                 {"name": "Lifting de Pestañas + Masajes Podales", "cash": "62.000", "list": "Consultar", "time": "--", "best": False}
+            ]},
+            {"name": "Combo 10", "items": [
+                {"name": "Manicuria con semi + Belleza de pies con semi", "cash": "56.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]}
     ]},

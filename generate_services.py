@@ -141,13 +141,10 @@ data = [
     ]},
     {"tab": "gift-cards", "title": "Gift Cards", "categories": [
         {"name": "Combo 1", "items": [
-            {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False},
-            {"name": "Masaje Piedras Calientes + Masajes Podales", "cash": "55.000", "list": "Consultar", "time": "--", "best": False},
-            {"name": "Manicuría + Pedicuría + Perfilado de Cejas", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
+            {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
         ]},
-        {"name": "Brakko Premium 🥈", "items": [
-            {"name": "Masaje Relajante + Reflexología", "cash": "80.000", "list": "Consultar", "time": "--", "best": False},
-            {"name": "Masaje Strong + Pedicuría", "cash": "87.000", "list": "Consultar", "time": "--", "best": False}
+        {"name": "Combo 2", "items": [
+            {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
         ]},
         {"name": "Brakko Experience 🥇", "items": [
             {"name": "Higiene Facial + Reflexología", "cash": "90.000", "list": "Consultar", "time": "--", "best": False},

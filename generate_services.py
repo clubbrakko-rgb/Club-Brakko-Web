@@ -159,11 +159,17 @@ data = [
         {"columns": [
             {"name": "Combo 5", "items": [
                 {"name": "Masaje Relajante + Spa de Manos y Pies", "cash": "83.000", "list": "Consultar", "time": "--", "best": False}
+            ]},
+            {"name": "Combo 6", "items": [
+                {"name": "Peeling Hollywood", "cash": "80.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [
             {"name": "Combo 7", "items": [
                 {"name": "Higiene Facial con Ozonoterapia + Masajes Podales", "cash": "72.000", "list": "Consultar", "time": "--", "best": False}
+            ]},
+            {"name": "Combo 8", "items": [
+                {"name": "Lifting Japones", "cash": "44.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [

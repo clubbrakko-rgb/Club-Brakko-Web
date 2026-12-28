@@ -140,8 +140,8 @@ data = [
         ]}
     ]},
     {"tab": "gift-cards", "title": "Gift Cards", "categories": [
-        {"name": "Brakko Relax 🥉", "items": [
-            {"name": "Masaje Relajante + Reiki", "cash": "55.000", "list": "Consultar", "time": "--", "best": False},
+        {"name": "Combo 1", "items": [
+            {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False},
             {"name": "Masaje Piedras Calientes + Masajes Podales", "cash": "55.000", "list": "Consultar", "time": "--", "best": False},
             {"name": "Manicuría + Pedicuría + Perfilado de Cejas", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
         ]},

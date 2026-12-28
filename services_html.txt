@@ -1170,17 +1170,17 @@
                     </div>
                     <div class="menu-category" id="gift-cards">
                         <div class="category-header">
-                            <h3>Brakko Relax 🥉</h3>
+                            <h3>Combo 1</h3>
                             <div class="line"></div>
                         </div>
                         <div class="service-grid">
                             <div class="service-card">
-                                <div class="service-name">Masaje Relajante + Reiki</div>
+                                <div class="service-name">Masaje Premium (90 min.)</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
                                         <div class="price-list">Consultar <span>Lista</span></div>
                                     </div>
                                 </div>

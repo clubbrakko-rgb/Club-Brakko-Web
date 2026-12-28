@@ -148,8 +148,13 @@ data = [
                 {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
             ]}
         ]},
-        {"name": "Combo 3", "items": [
-            {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "Consultar", "time": "--", "best": False}
+        {"columns": [
+            {"name": "Combo 3", "items": [
+                {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "Consultar", "time": "--", "best": False}
+            ]},
+            {"name": "Combo 4", "items": [
+                {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
+            ]}
         ]}
     ]},
     {"tab": "actividades", "title": "Nuestras Actividades", "categories": [

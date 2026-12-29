@@ -28,7 +28,7 @@ data = [
             {"name": "Corte Niño/a (Hasta 7 años)", "desc": "Incluye Lavado y Modelado", "cash": "20.000", "list": "22.000", "time": "30'", "best": False},
             {"name": "Tintura (Desde)", "desc": "Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco", "cash": "69.000", "list": "75.900", "time": "120'", "best": False},
             {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False},
-            {"name": "Alisado / Keratina (Desde)", "cash": "80.000", "list": "88.000", "time": "120'", "best": False},
+            {"name": "Alisado / Keratina (Desde)", "desc": "Con o sin formol", "cash": "80.000", "list": "88.000", "time": "120'", "best": False},
             {"name": "Baño de Crema Karseell", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
             {"name": "Peinado para Fiestas", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
             {"name": "Cauterización Células Madres", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},

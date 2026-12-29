@@ -13,12 +13,12 @@ data = [
             {"name": "Spa de Manos", "cash": "19.000", "list": "20.900", "time": "30'", "best": True}
         ]},
         {"name": "Estética de Pies", "items": [
-            {"name": "Belleza de Pies sin Esmaltado", "cash": "26.000", "list": "26.400", "time": "30'", "best": False},
-            {"name": "Belleza de Pies con Esmaltado Semipermanente o Tradicional", "cash": "30.000", "list": "30.800", "time": "60'", "best": False},
-            {"name": "Spa de Pies", "cash": "22.000", "list": "22.000", "time": "40'", "best": True},
-            {"name": "Pedicuría sin Esmaltado", "cash": "35.000", "list": "35.200", "time": "50'", "best": False},
-            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "cash": "38.000", "list": "38.500", "time": "60'", "best": False},
-            {"name": "Promo Spa Manos y Pies", "cash": "39.000", "list": "38.500", "time": "90'", "best": True}
+            {"name": "Belleza de Pies sin Esmaltado", "cash": "26.000", "list": "28.600", "time": "30'", "best": False},
+            {"name": "Belleza de Pies con Esmaltado Semipermanente o Tradicional", "cash": "30.000", "list": "33.000", "time": "60'", "best": False},
+            {"name": "Spa de Pies", "cash": "22.000", "list": "24.200", "time": "40'", "best": True},
+            {"name": "Pedicuría sin Esmaltado", "cash": "35.000", "list": "38.500", "time": "50'", "best": False},
+            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "cash": "38.000", "list": "41.800", "time": "60'", "best": False},
+            {"name": "Promo Spa Manos y Pies", "cash": "39.000", "list": "42.900", "time": "90'", "best": True}
         ]}
     ]},
     {"tab": "peluqueria", "title": "Peluquería", "categories": [

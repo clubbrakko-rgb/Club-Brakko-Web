@@ -192,7 +192,7 @@
                     </div>
                     <div class="menu-category" id="peluqueria">
                         <div class="category-header">
-                            <h3>Peluquería</h3>
+                            <h3>Cortes</h3>
                             <div class="line"></div>
                         </div>
                         <div class="service-grid">
@@ -219,6 +219,17 @@
                                 </div>
                             </div>
                             <div class="service-card">
+                                <div class="service-name">Corte Flequillo</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$8.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$8.800 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
                                 <div class="service-name">Corte Niño/a (Hasta 7 años)</div>
                                 <div class="service-desc">Incluye Lavado y Modelado</div>
                                 <div class="service-details-row">
@@ -229,6 +240,12 @@
                                     </div>
                                 </div>
                             </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Tintura/Decoloración</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Tintura (Desde)</div>
                                 <div class="service-desc">Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco</div>
@@ -237,61 +254,6 @@
                                     <div class="service-prices">
                                         <div class="price-cash">$69.000 <span>Efectivo</span></div>
                                         <div class="price-list">$75.900 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Reflejos / Mechas / Balayage</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$170.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$187.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Alisado / Keratina (Desde)</div>
-                                <div class="service-desc">Con o sin formol</div>
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 120'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$80.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$88.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card promo-badge">
-                                <div class="service-name">Baño de Crema Karseell</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Peinado para Fiestas</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$77.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card promo-badge">
-                                <div class="service-name">Cauterización Células Madres</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -307,6 +269,23 @@
                                 </div>
                             </div>
                             <div class="service-card">
+                                <div class="service-name">Reflejos / Mechas / Balayage</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$170.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$187.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Tratamientos Nutritivos</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
+                            <div class="service-card">
                                 <div class="service-name">Biotina</div>
                                 
                                 <div class="service-details-row">
@@ -317,36 +296,70 @@
                                     </div>
                                 </div>
                             </div>
+                            <div class="service-card promo-badge">
+                                <div class="service-name">Cauterización Células Madres</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card promo-badge">
+                                <div class="service-name">Baño de Crema Karseell</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Tratamientos Alisantes</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
                             <div class="service-card">
-                                <div class="service-name">Brushing</div>
+                                <div class="service-name">Alisado / Keratina (Desde)</div>
+                                <div class="service-desc">Con o sin formol</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 120'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$80.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$88.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Otros Tratamientos</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">Peinado para Fiestas</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$38.500 <span>Lista</span></div>
+                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$77.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Planchita</div>
-                                
+                                <div class="service-name">Trenzas</div>
+                                <div class="service-desc">Incluye Lavado y Brushing</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
                                         <div class="price-cash">$45.000 <span>Efectivo</span></div>
                                         <div class="price-list">$49.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Corte Flequillo</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$8.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$8.800 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -362,13 +375,24 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Trenzas</div>
-                                <div class="service-desc">Incluye Lavado y Brushing</div>
+                                <div class="service-name">Planchita</div>
+                                
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
                                         <div class="price-cash">$45.000 <span>Efectivo</span></div>
                                         <div class="price-list">$49.500 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Brushing</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$38.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>

@@ -412,6 +412,20 @@ h1, h2, h3, h4 {
     letter-spacing: 1px;
 }
 
+.service-card.promo-badge::before {
+    content: 'Promoción';
+    position: absolute;
+    top: 15px;
+    right: -30px;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 0.7rem;
+    padding: 4px 30px;
+    transform: rotate(45deg);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
 .service-name {
     font-size: 1.1rem;
     font-weight: 600;

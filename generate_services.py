@@ -23,16 +23,22 @@ data = [
     ]},
     {"tab": "peluqueria", "title": "Peluquería", "categories": [
         {"name": "Peluquería", "items": [
-            {"name": "Corte Dama", "desc": "Incluye Lavado y Modelado", "cash": "32.000", "list": "33.000", "time": "60'", "best": False},
-            {"name": "Corte Hombre", "cash": "24.000", "list": "26.400", "time": "40'", "best": False},
-            {"name": "Corte Niño (Hasta 7 años)", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
-            {"name": "Tintura (Desde)", "cash": "65.000", "list": "71.500", "time": "120'", "best": False},
-            {"name": "Reflejos / Mechas / Balayage", "cash": "160.000", "list": "176.000", "time": "--", "best": False},
-            {"name": "Alisado / Keratina (Desde)", "cash": "70.000", "list": "77.000", "time": "120'", "best": False},
-            {"name": "Baño de Crema Karseell", "cash": "60.000", "list": "66.000", "time": "90'", "best": True},
+            {"name": "Corte Dama", "desc": "Incluye Lavado y Modelado", "cash": "32.000", "list": "35.200", "time": "60'", "best": False},
+            {"name": "Corte Hombre", "desc": "Incluye Lavado y Modelado", "cash": "26.000", "list": "28.600", "time": "40'", "best": False},
+            {"name": "Corte Niño/a (Hasta 7 años)", "desc": "Incluye Lavado y Modelado", "cash": "20.000", "list": "22.000", "time": "30'", "best": False},
+            {"name": "Tintura (Desde)", "desc": "Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco", "cash": "69.000", "list": "75.900", "time": "120'", "best": False},
+            {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False},
+            {"name": "Alisado / Keratina (Desde)", "cash": "80.000", "list": "88.000", "time": "120'", "best": False},
+            {"name": "Baño de Crema Karseell", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
             {"name": "Peinado para Fiestas", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
-            {"name": "Cauterización Células Madres", "cash": "65.000", "list": "71.500", "time": "90'", "best": True},
-            {"name": "Reflejos Hombre Desde", "cash": "85.000", "list": "93.500", "time": "--", "best": False}
+            {"name": "Cauterización Células Madres", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
+            {"name": "Reflejos Hombre Desde", "cash": "85.000", "list": "93.500", "time": "--", "best": False},
+            {"name": "Biotina", "cash": "60.000", "list": "66.000", "time": "--", "best": False},
+            {"name": "Brushing", "cash": "35.000", "list": "38.500", "time": "--", "best": False},
+            {"name": "Planchita", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
+            {"name": "Corte Flequillo", "cash": "8.000", "list": "8.800", "time": "--", "best": False},
+            {"name": "Lavado y Secado", "cash": "25.000", "list": "27.500", "time": "--", "best": False},
+            {"name": "Trenzas", "desc": "Incluye Lavado y Brushing", "cash": "45.000", "list": "49.500", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "pestanas-cejas", "title": "Pestañas y Cejas", "categories": [
@@ -212,7 +218,7 @@ html += """                </div>
 """
 
 def render_card(item, indent="                            "):
-    best = ' best-seller' if item.get("best", False) else ''
+    best = ' promo-badge' if item.get("promo", False) else (' best-seller' if item.get("best", False) else '')
     cash = f'${item["cash"]}' if item["cash"] != 'Consultar' else 'Consultar'
     list_val = f'${item["list"]}' if item.get("list", "Consultar") != 'Consultar' else 'Consultar'
     list_price = f'{list_val} <span>Lista</span>' if item.get("list", "") != '' else ''

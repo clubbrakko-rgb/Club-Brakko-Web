@@ -70,13 +70,13 @@ data = [
             {"name": "Remoción", "cash": "17.000", "list": "18.700", "time": "20'", "best": False}
         ]},
         {"name": "Cejas y Promos", "items": [
-            {"name": "Perfilado de Cejas", "cash": "16.000", "list": "17.600", "time": "30'", "best": False},
-            {"name": "Perfilado de Cejas y Henna", "cash": "29.000", "list": "31.900", "time": "20'", "best": False},
-            {"name": "Laminado de Cejas y Perfilado", "cash": "33.000", "list": "36.300", "time": "45'", "best": False},
-            {"name": "Laminado de Cejas y Perfilado + Henna", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
+            {"name": "Perfilado de Cejas", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
+            {"name": "Perfilado de Cejas y Henna", "cash": "31.000", "list": "34.100", "time": "45'", "best": False},
+            {"name": "Laminado de Cejas y Perfilado", "cash": "35.000", "list": "38.500", "time": "60'", "best": False},
+            {"name": "Laminado de Cejas y Perfilado + Henna", "cash": "42.000", "list": "46.200", "time": "60'", "best": False},
             {"name": "Microblading", "cash": "Consultar", "list": "", "time": "--", "best": False},
-            {"name": "Promo Ojos: Lifting Completo + Laminado + Perfilado", "cash": "60.000", "list": "66.000", "time": "60'", "best": False},
-            {"name": "Promo Ojos: Lifting Completo + Perfilado", "cash": "49.000", "list": "53.900", "time": "60'", "best": False}
+            {"name": "Lifting Completo + Laminado + Perfilado", "cash": "65.000", "list": "71.500", "time": "90'", "best": False},
+            {"name": "Lifting Completo + Perfilado", "cash": "53.000", "list": "58.300", "time": "60'", "best": False}
         ]}
     ]},
     {"tab": "cosmiatria", "title": "Cosmiatría", "categories": [

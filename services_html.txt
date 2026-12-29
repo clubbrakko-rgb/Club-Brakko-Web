@@ -603,8 +603,8 @@
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$16.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$17.600 <span>Lista</span></div>
+                                        <div class="price-cash">$18.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$19.800 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -612,10 +612,10 @@
                                 <div class="service-name">Perfilado de Cejas y Henna</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 20'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 45'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$29.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$31.900 <span>Lista</span></div>
+                                        <div class="price-cash">$31.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$34.100 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -623,10 +623,10 @@
                                 <div class="service-name">Laminado de Cejas y Perfilado</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 45'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$33.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$36.300 <span>Lista</span></div>
+                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$38.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -636,8 +636,8 @@
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$40.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$44.000 <span>Lista</span></div>
+                                        <div class="price-cash">$42.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$46.200 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -653,24 +653,24 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo Ojos: Lifting Completo + Laminado + Perfilado</div>
+                                <div class="service-name">Lifting Completo + Laminado + Perfilado</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$66.000 <span>Lista</span></div>
+                                        <div class="price-cash">$65.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$71.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo Ojos: Lifting Completo + Perfilado</div>
+                                <div class="service-name">Lifting Completo + Perfilado</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$49.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$53.900 <span>Lista</span></div>
+                                        <div class="price-cash">$53.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$58.300 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>

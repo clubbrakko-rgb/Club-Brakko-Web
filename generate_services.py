@@ -43,7 +43,7 @@ data = [
             {"name": "Alisado / Keratina (Desde)", "desc": "Con o sin formol", "cash": "80.000", "list": "88.000", "time": "120'", "best": False}
         ]},
         {"name": "Otros Tratamientos", "items": [
-            {"name": "Peinado para Fiestas", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
+            {"name": "Peinado para Fiestas (Desde)", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
             {"name": "Trenzas", "desc": "Incluye Lavado y Brushing", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
             {"name": "Lavado y Secado", "cash": "25.000", "list": "27.500", "time": "--", "best": False},
             {"name": "Planchita", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
@@ -52,16 +52,22 @@ data = [
     ]},
     {"tab": "pestanas-cejas", "title": "Pestañas y Cejas", "categories": [
         {"name": "Pestañas", "items": [
-            {"name": "Lifting de Pestañas + Tinte y Botox", "cash": "38.000", "list": "41.800", "time": "60'", "best": False},
-            {"name": "Pelo x Pelo Clásicas (Full)", "cash": "39.000", "list": "42.900", "time": "40'", "best": False},
-            {"name": "Pelo x Pelo Clásicas (Service)", "cash": "37.000", "list": "40.700", "time": "90'", "best": False},
-            {"name": "Efecto Rímel o Húmedo (Full)", "cash": "41.000", "list": "45.100", "time": "90'", "best": False},
-            {"name": "Efecto Rímel o Húmedo (Service)", "cash": "39.000", "list": "42.900", "time": "90'", "best": False},
-            {"name": "Tecnológicas 2D (Full)", "cash": "44.000", "list": "48.400", "time": "90'", "best": False},
-            {"name": "Tecnológicas 2D (Service)", "cash": "42.000", "list": "46.200", "time": "90'", "best": False},
-            {"name": "Tecnológicas 4D (Full)", "cash": "46.000", "list": "50.600", "time": "90'", "best": False},
-            {"name": "Tecnológicas 4D (Service)", "cash": "44.000", "list": "48.400", "time": "90'", "best": False},
-            {"name": "Consultar por Volumen // Tecnológicas 5 y 6D", "cash": "Consultar", "list": "", "time": "--", "best": False}
+            {"name": "Lifting de Pestañas + Tinte y Botox", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
+            {"name": "Full Service Clásicas", "cash": "42.000", "list": "46.200", "time": "120'", "best": False},
+            {"name": "Service Clásicas", "cash": "40.000", "list": "44.000", "time": "90'", "best": False},
+            {"name": "Full Service Efecto Rimmel", "cash": "44.000", "list": "48.400", "time": "120'", "best": False},
+            {"name": "Service Efecto Rimmel", "cash": "43.000", "list": "47.300", "time": "90'", "best": False},
+            {"name": "Full Tecnológicas 2D", "cash": "47.000", "list": "51.700", "time": "90'", "best": False},
+            {"name": "Service Tecnológicas 2D", "cash": "45.000", "list": "49.500", "time": "90'", "best": False},
+            {"name": "Full Tecnológicas 4D", "cash": "49.000", "list": "53.900", "time": "90'", "best": False},
+            {"name": "Service Tecnológicas 4D", "cash": "47.000", "list": "51.700", "time": "90'", "best": False},
+            {"name": "Full Volumen", "cash": "50.000", "list": "55.000", "time": "120'", "best": False},
+            {"name": "Service Volumen", "cash": "48.000", "list": "52.800", "time": "120'", "best": False},
+            {"name": "Full Tecnológicas 5D", "cash": "52.000", "list": "57.200", "time": "120'", "best": False},
+            {"name": "Service Tecnológicas 5D", "cash": "50.000", "list": "55.000", "time": "120'", "best": False},
+            {"name": "Full Tecnológicas 6D", "cash": "55.000", "list": "60.500", "time": "120'", "best": False},
+            {"name": "Service Tecnológicas 6D", "cash": "53.000", "list": "58.300", "time": "120'", "best": False},
+            {"name": "Remoción", "cash": "17.000", "list": "18.700", "time": "20'", "best": False}
         ]},
         {"name": "Cejas y Promos", "items": [
             {"name": "Perfilado de Cejas", "cash": "16.000", "list": "17.600", "time": "30'", "best": False},

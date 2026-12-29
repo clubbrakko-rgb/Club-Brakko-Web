@@ -29,7 +29,7 @@ data = [
             {"name": "Corte Niño/a (Hasta 7 años)", "desc": "Incluye Lavado y Modelado", "cash": "20.000", "list": "22.000", "time": "30'", "best": False}
         ]},
         {"name": "Tintura/Decoloración", "items": [
-            {"name": "Tintura (Desde)", "desc": "Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco", "cash": "69.000", "list": "75.900", "time": "120'", "best": False},
+            {"name": "Tintura (Desde)", "desc": "Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco", "cash": "50.000", "list": "75.900", "time": "120'", "best": False, "promo": True},
             {"name": "Reflejos Hombre Desde", "cash": "85.000", "list": "93.500", "time": "--", "best": False},
             {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False}
         ]},

@@ -52,7 +52,9 @@ data = [
     ]},
     {"tab": "pestanas-cejas", "title": "Pestañas y Cejas", "categories": [
         {"name": "Pestañas", "items": [
-            {"name": "Lifting de Pestañas + Tinte y Botox", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
+            {"name": "Lifting de Pestañas + Tinte y Botox", "cash": "40.000", "list": "44.000", "time": "60'", "best": False}
+        ]},
+        {"name": "Extensiones", "items": [
             {"name": "Full Service Clásicas", "cash": "42.000", "list": "46.200", "time": "120'", "best": False},
             {"name": "Service Clásicas", "cash": "40.000", "list": "44.000", "time": "90'", "best": False},
             {"name": "Full Service Efecto Rimmel", "cash": "44.000", "list": "48.400", "time": "120'", "best": False},
@@ -69,12 +71,14 @@ data = [
             {"name": "Service Tecnológicas 6D", "cash": "53.000", "list": "58.300", "time": "120'", "best": False},
             {"name": "Remoción", "cash": "17.000", "list": "18.700", "time": "20'", "best": False}
         ]},
-        {"name": "Cejas y Promos", "items": [
+        {"name": "Cejas", "items": [
             {"name": "Perfilado de Cejas", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
             {"name": "Perfilado de Cejas y Henna", "cash": "31.000", "list": "34.100", "time": "45'", "best": False},
             {"name": "Laminado de Cejas y Perfilado", "cash": "35.000", "list": "38.500", "time": "60'", "best": False},
             {"name": "Laminado de Cejas y Perfilado + Henna", "cash": "42.000", "list": "46.200", "time": "60'", "best": False},
-            {"name": "Microblading", "cash": "Consultar", "list": "", "time": "--", "best": False},
+            {"name": "Microblading", "cash": "Consultar", "list": "", "time": "--", "best": False}
+        ]},
+        {"name": "Combos", "items": [
             {"name": "Lifting Completo + Laminado + Perfilado", "cash": "65.000", "list": "71.500", "time": "90'", "best": False},
             {"name": "Lifting Completo + Perfilado", "cash": "53.000", "list": "58.300", "time": "60'", "best": False}
         ]}

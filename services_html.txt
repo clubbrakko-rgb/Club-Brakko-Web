@@ -426,6 +426,12 @@
                                     </div>
                                 </div>
                             </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Extensiones</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Full Service Clásicas</div>
                                 
@@ -593,7 +599,7 @@
                             </div>
                         </div><br>
                         <div class="category-header">
-                            <h3>Cejas y Promos</h3>
+                            <h3>Cejas</h3>
                             <div class="line"></div>
                         </div>
                         <div class="service-grid">
@@ -652,6 +658,12 @@
                                     </div>
                                 </div>
                             </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Combos</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Lifting Completo + Laminado + Perfilado</div>
                                 

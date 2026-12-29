@@ -3,14 +3,14 @@ import json
 data = [
     {"tab": "manos-pies", "title": "Manos y Pies", "categories": [
         {"name": "Manicuría", "items": [
-            {"name": "Manicuría con Esmaltado Tradicional", "cash": "23.000", "list": "25.300", "time": "30'", "best": False},
-            {"name": "Manicuría con Esmaltado Semipermanente", "cash": "24.000", "list": "26.400", "time": "60'", "best": False},
-            {"name": "Kapping", "cash": "33.000", "list": "36.300", "time": "90'", "best": False},
-            {"name": "Service Esculpidas (Gel, Polygel)", "cash": "35.000", "list": "38.500", "time": "90'", "best": False},
-            {"name": "Full Set Esculpidas (Gel, Polygel)", "cash": "39.000", "list": "42.900", "time": "120'", "best": False},
-            {"name": "Manicuría sin Esmaltado", "cash": "20.000", "list": "22.000", "time": "30'", "best": False},
-            {"name": "Soft Gel", "cash": "35.000", "list": "38.500", "time": "90'", "best": False},
-            {"name": "Spa de Manos", "cash": "17.000", "list": "18.700", "time": "30'", "best": True}
+            {"name": "Manicuría con Esmaltado Tradicional", "cash": "25.000", "list": "25.300", "time": "45'", "best": False},
+            {"name": "Manicuría con Esmaltado Semipermanente", "cash": "26.000", "list": "26.400", "time": "60'", "best": False},
+            {"name": "Kapping", "cash": "36.000", "list": "36.300", "time": "90'", "best": False},
+            {"name": "Service Esculpidas (Gel, Polygel)", "cash": "38.000", "list": "38.500", "time": "90'", "best": False},
+            {"name": "Full Set Esculpidas (Gel, Polygel)", "cash": "41.000", "list": "42.900", "time": "120'", "best": False},
+            {"name": "Manicuría sin Esmaltado", "cash": "22.000", "list": "22.000", "time": "30'", "best": False},
+            {"name": "Soft Gel", "cash": "38.000", "list": "38.500", "time": "90'", "best": False},
+            {"name": "Spa de Manos", "cash": "19.000", "list": "18.700", "time": "30'", "best": True}
         ]},
         {"name": "Estética de Pies", "items": [
             {"name": "Belleza de Pies sin Esmaltado", "cash": "24.000", "list": "26.400", "time": "30'", "best": False},

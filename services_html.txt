@@ -35,7 +35,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 45'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$25.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$25.300 <span>Lista</span></div>
+                                        <div class="price-list">$27.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -46,7 +46,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$26.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$26.400 <span>Lista</span></div>
+                                        <div class="price-list">$28.600 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -57,7 +57,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$36.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$36.300 <span>Lista</span></div>
+                                        <div class="price-list">$39.600 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -68,7 +68,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$38.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$38.500 <span>Lista</span></div>
+                                        <div class="price-list">$41.800 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -90,7 +90,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$22.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$22.000 <span>Lista</span></div>
+                                        <div class="price-list">$24.200 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -101,7 +101,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$38.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$38.500 <span>Lista</span></div>
+                                        <div class="price-list">$41.800 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -112,7 +112,7 @@
                                     <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$19.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$18.700 <span>Lista</span></div>
+                                        <div class="price-list">$20.900 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>

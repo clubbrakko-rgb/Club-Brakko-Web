@@ -198,11 +198,11 @@
                         <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Corte Dama</div>
-                                
+                                <div class="service-desc">Incluye Lavado y Modelado</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$30.000 <span>Efectivo</span></div>
+                                        <div class="price-cash">$32.000 <span>Efectivo</span></div>
                                         <div class="price-list">$33.000 <span>Lista</span></div>
                                     </div>
                                 </div>

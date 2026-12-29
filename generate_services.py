@@ -23,7 +23,7 @@ data = [
     ]},
     {"tab": "peluqueria", "title": "Peluquería", "categories": [
         {"name": "Peluquería", "items": [
-            {"name": "Corte Dama", "cash": "30.000", "list": "33.000", "time": "60'", "best": False},
+            {"name": "Corte Dama", "desc": "Incluye Lavado y Modelado", "cash": "32.000", "list": "33.000", "time": "60'", "best": False},
             {"name": "Corte Hombre", "cash": "24.000", "list": "26.400", "time": "40'", "best": False},
             {"name": "Corte Niño (Hasta 7 años)", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
             {"name": "Tintura (Desde)", "cash": "65.000", "list": "71.500", "time": "120'", "best": False},

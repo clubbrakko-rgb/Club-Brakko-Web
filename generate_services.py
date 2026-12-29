@@ -25,7 +25,7 @@ data = [
         {"name": "Cortes", "items": [
             {"name": "Corte Dama", "desc": "Incluye Lavado y Modelado", "cash": "32.000", "list": "35.200", "time": "60'", "best": False},
             {"name": "Corte Hombre", "desc": "Incluye Lavado y Modelado", "cash": "26.000", "list": "28.600", "time": "40'", "best": False},
-            {"name": "Corte Flequillo", "cash": "8.000", "list": "8.800", "time": "--", "best": False},
+            {"name": "Corte Flequillo", "cash": "8.000", "list": "8.800", "time": "20'", "best": False},
             {"name": "Corte Niño/a (Hasta 7 años)", "desc": "Incluye Lavado y Modelado", "cash": "20.000", "list": "22.000", "time": "30'", "best": False}
         ]},
         {"name": "Tintura/Decoloración", "items": [
@@ -34,9 +34,10 @@ data = [
             {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False}
         ]},
         {"name": "Tratamientos Nutritivos", "items": [
-            {"name": "Biotina", "cash": "60.000", "list": "66.000", "time": "--", "best": False},
+            {"name": "Biotina", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Cauterización Células Madres", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
-            {"name": "Baño de Crema Karseell", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True}
+            {"name": "Baño de Crema Karseell", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
+            {"name": "Ampolla", "cash": "35.000", "list": "38.500", "time": "90'", "best": False}
         ]},
         {"name": "Tratamientos Alisantes", "items": [
             {"name": "Alisado / Keratina (Desde)", "desc": "Con o sin formol", "cash": "80.000", "list": "88.000", "time": "120'", "best": False}

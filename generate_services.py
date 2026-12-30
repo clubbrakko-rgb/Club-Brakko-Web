@@ -213,7 +213,7 @@ data = [
             {"name": "Acompañamiento Profesional y Personalizado", "cash": "Consultar", "list": "", "time": "--", "best": True}
         ]}
     ]},
-    {"tab": "gift-cards", "title": "Gift Cards", "categories": [
+    {"tab": "gift-cards", "title": "Gift Cards", "desc": "Combos de referencia. Las Gift Cards se pueden armar con todos los servicios que ofrecemos, además de productos y montos de dinero.", "categories": [
         {"columns": [
             {"name": "Combo 1", "items": [
                 {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "47.300", "time": "--", "best": False}
@@ -310,6 +310,8 @@ def render_card(item, indent="                            "):
 for i, tab in enumerate(data):
     active = ' active' if i == 0 else ''
     html += f'                    <div class="menu-category{active}" id="{tab["tab"]}">\n'
+    if tab.get("desc"):
+        html += f'                        <p class="category-desc">{tab["desc"]}</p>\n'
     
     for cat in tab["categories"]:
         if "columns" in cat:

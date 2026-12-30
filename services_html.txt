@@ -1742,6 +1742,7 @@
                         </div><br>
                     </div>
                     <div class="menu-category" id="gift-cards">
+                        <p class="category-desc">Combos de referencia. Las Gift Cards se pueden armar con todos los servicios que ofrecemos, además de productos y montos de dinero.</p>
                         <div class="service-grid combo-pair-grid">
                             <div class="combo-column">
                                 <div class="category-header">

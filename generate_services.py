@@ -87,13 +87,15 @@ data = [
         {"name": "Tratamientos Faciales", "items": [
             {"name": "Higiene Facial", "desc": "Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
             {"name": "Peeling de Verano", "desc": "Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},
-            {"name": "Dermapen + Exoxomas", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
-            {"name": "Higiene Profunda de Espalda", "cash": "60.000", "list": "66.000", "time": "70'", "best": False},
+            {"name": "Dermapen + Exoxomas", "desc": "Microneedling combinado con exoxomas para acompañar la renovación cutánea y mejorar la textura y luminosidad.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
+            {"name": "Higiene + Pulido de Espalda", "desc": "Higiene profunda y exfoliación para eliminar impurezas y mejorar la textura de la piel de la espalda. Incluye ozonoterapia.", "cash": "60.000", "list": "66.000", "time": "70'", "best": False},
             {"name": "Higiene Facial + Dermaplaning", "desc": "Exfoliación superficial con bisturí que elimina células muertas y vello fino, dejando la piel más suave, lisa y luminosa.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Higiene Facial + Radiofrecuencia", "desc": "Combina higiene facial con radiofrecuencia para estimular la producción de colágeno y mejorar la firmeza y elasticidad de la piel.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Colagenina y Fillerina (1 Sesión)", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
             {"name": "Colagenina y Fillerina (2 Sesiones)", "cash": "63.000", "list": "69.300", "time": "90'", "best": False},
-            {"name": "Hydralips", "cash": "30.000", "list": "33.000", "time": "30'", "best": False}
+            {"name": "Hidratación de Labios", "desc": "Tratamiento adicional para sumar a cualquiera de tus sesiones y aportar hidratación y suavidad a los labios.", "cash": "30.000", "list": "33.000", "time": "30'", "best": False},
+            {"name": "Dermapen + PDRN Salmon", "desc": "Tratamiento de microneedling con PDRN, orientado a revitalizar la piel y mejorar progresivamente su aspecto y uniformidad.", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
+            {"name": "Dermapen + Activos Personalizados", "desc": "Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.", "cash": "60.000", "list": "66.000", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "masajes", "title": "Masajes", "categories": [

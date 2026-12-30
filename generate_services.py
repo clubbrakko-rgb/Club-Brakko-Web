@@ -85,25 +85,15 @@ data = [
     ]},
     {"tab": "cosmiatria", "title": "Cosmiatría", "categories": [
         {"name": "Tratamientos Faciales", "items": [
-            {"name": "Higiene Premium", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
-            {"name": "Peeling", "cash": "50.000", "list": "55.000", "time": "60'", "best": True},
-            {"name": "Microneedling", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},
+            {"name": "Higiene Facial", "desc": "Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
+            {"name": "Peeling Verano", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
+            {"name": "Dermapen + Exoxomas", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Higiene Profunda de Espalda", "cash": "60.000", "list": "66.000", "time": "70'", "best": False},
-            {"name": "Rejuvenecimiento en Manos", "cash": "25.000", "list": "27.500", "time": "20'", "best": True},
             {"name": "Higiene Premium con Dermaplaning", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
-            {"name": "Dermaplaning con Nanoneedling", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
             {"name": "Radiofrecuencia Facial", "cash": "50.000", "list": "55.000", "time": "90'", "best": False},
-            {"name": "Higiene con Terapia LED", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},
-            {"name": "Hidratación con Ultrasonido", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},
-            {"name": "Tratamiento con Acné", "cash": "50.000", "list": "55.000", "time": "90'", "best": False},
             {"name": "Colagenina y Fillerina (1 Sesión)", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
             {"name": "Colagenina y Fillerina (2 Sesiones)", "cash": "63.000", "list": "69.300", "time": "90'", "best": False},
-            {"name": "Cauterización de Acrocordones con Plasma Pen", "cash": "Consultar", "list": "", "time": "--", "best": False},
-            {"name": "Spa Facial", "cash": "50.000", "list": "55.000", "time": "90'", "best": False},
-            {"name": "Vita C", "cash": "50.000", "list": "55.000", "time": "60'", "best": False},
-            {"name": "Facial Holístico", "cash": "50.000", "list": "55.000", "time": "90'", "best": False},
-            {"name": "Hydralips", "cash": "30.000", "list": "33.000", "time": "30'", "best": False},
-            {"name": "Exoxomas", "cash": "60.000", "list": "66.000", "time": "60'", "best": False}
+            {"name": "Hydralips", "cash": "30.000", "list": "33.000", "time": "30'", "best": False}
         ]}
     ]},
     {"tab": "masajes", "title": "Masajes", "categories": [

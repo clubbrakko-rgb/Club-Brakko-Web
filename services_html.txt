@@ -695,8 +695,8 @@
                         </div>
                         <div class="service-grid">
                             <div class="service-card best-seller">
-                                <div class="service-name">Higiene Premium</div>
-                                
+                                <div class="service-name">Higiene Facial</div>
+                                <div class="service-desc">Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
@@ -706,10 +706,10 @@
                                 </div>
                             </div>
                             <div class="service-card best-seller">
-                                <div class="service-name">Peeling</div>
+                                <div class="service-name">Peeling Verano</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$50.000 <span>Efectivo</span></div>
                                         <div class="price-list">$55.000 <span>Lista</span></div>
@@ -717,13 +717,13 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Microneedling</div>
+                                <div class="service-name">Dermapen + Exoxomas</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$60.500 <span>Lista</span></div>
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$66.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -735,17 +735,6 @@
                                     <div class="service-prices">
                                         <div class="price-cash">$60.000 <span>Efectivo</span></div>
                                         <div class="price-list">$66.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Rejuvenecimiento en Manos</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 20'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$25.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$27.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -761,51 +750,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Dermaplaning con Nanoneedling</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$77.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
                                 <div class="service-name">Radiofrecuencia Facial</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Higiene con Terapia LED</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$60.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Hidratación con Ultrasonido</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$60.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Tratamiento con Acné</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
@@ -838,50 +783,6 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Cauterización de Acrocordones con Plasma Pen</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Spa Facial</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Vita C</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Facial Holístico</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
                                 <div class="service-name">Hydralips</div>
                                 
                                 <div class="service-details-row">
@@ -889,17 +790,6 @@
                                     <div class="service-prices">
                                         <div class="price-cash">$30.000 <span>Efectivo</span></div>
                                         <div class="price-list">$33.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Exoxomas</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$66.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>

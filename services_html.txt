@@ -1144,7 +1144,7 @@
                         <p class="category-desc">Promociones y combos disponibles:</p>
                         <div class="service-grid">
                             <div class="service-card">
-                                <div class="service-name">Promo 1</div>
+                                <div class="service-name">Combo 1</div>
                                 <div class="service-desc">Pierna completa + cavado completo + tira de cola</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1154,7 +1154,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 2</div>
+                                <div class="service-name">Combo 2</div>
                                 <div class="service-desc">Pierna completa + axilas + bozo</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1164,7 +1164,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 3</div>
+                                <div class="service-name">Combo 3</div>
                                 <div class="service-desc">Bozo + Mentón y cuello + axilas</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1174,7 +1174,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 4</div>
+                                <div class="service-name">Combo 4</div>
                                 <div class="service-desc">Abdomen completo + espalda completa + pecho</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1184,7 +1184,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 5</div>
+                                <div class="service-name">Combo 5</div>
                                 <div class="service-desc">Pierna completa + cavado completo + tira de cola + axilas + bozo + mentón</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1194,7 +1194,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 6</div>
+                                <div class="service-name">Combo 6</div>
                                 <div class="service-desc">Brazo completo + Abdomen + pierna completa</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -1204,7 +1204,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Promo 7</div>
+                                <div class="service-name">Combo 7</div>
                                 <div class="service-desc">Cavado bikini + axilas + bozo</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>

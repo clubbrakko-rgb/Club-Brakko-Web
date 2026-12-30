@@ -113,7 +113,7 @@
                         <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Belleza de Pies sin Esmaltado</div>
-                                
+                                <div class="service-desc">Tratamiento estético que incluye limado de uñas, prolijidad de cutículas y emprolijado de talones mediante torno, para lograr pies cuidados y prolijos.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
                                     <div class="service-prices">
@@ -124,7 +124,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Belleza de Pies con Esmaltado Semipermanente o Tradicional</div>
-                                
+                                <div class="service-desc">Tratamiento estético que incluye cuidado de uñas, cutículas y talones mediante torno, finalizando con esmaltado a elección.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
@@ -135,7 +135,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Pedicuría sin Esmaltado</div>
-                                
+                                <div class="service-desc">Tratamiento específico para el cuidado de los pies que trabaja sobre uñas encarnadas, callosidades y onicomicosis, utilizando instrumental profesional y bisturí para tratar las durezas más profundas.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 50'</div>
                                     <div class="service-prices">
@@ -146,7 +146,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Pedicuría con Esmaltado Semipermanente o Tradicional</div>
-                                
+                                <div class="service-desc">Tratamiento que trabaja sobre uñas encarnadas, callosidades y onicomicosis, mediante instrumental profesional y bisturí, finalizando con esmaltado a elección.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
@@ -174,7 +174,7 @@
                             </div>
                             <div class="service-card best-seller">
                                 <div class="service-name">Spa de Pies</div>
-                                
+                                <div class="service-desc">Experiencia de cuidado que combina exfoliación e hidratación para suavizar la piel y brindar una sensación de bienestar.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 40'</div>
                                     <div class="service-prices">

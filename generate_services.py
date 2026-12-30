@@ -12,14 +12,14 @@ data = [
             {"name": "Full Set Esculpidas (Gel, Polygel)", "desc": "Extensión de uñas para lograr el largo y la forma deseados, con un acabado personalizado.", "cash": "41.000", "list": "42.900", "time": "120'", "best": False}
         ]},
         {"name": "Estética de Pies", "items": [
-            {"name": "Belleza de Pies sin Esmaltado", "cash": "26.000", "list": "28.600", "time": "30'", "best": False},
-            {"name": "Belleza de Pies con Esmaltado Semipermanente o Tradicional", "cash": "30.000", "list": "33.000", "time": "60'", "best": False},
-            {"name": "Pedicuría sin Esmaltado", "cash": "35.000", "list": "38.500", "time": "50'", "best": False},
-            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "cash": "38.000", "list": "41.800", "time": "60'", "best": False}
+            {"name": "Belleza de Pies sin Esmaltado", "desc": "Tratamiento estético que incluye limado de uñas, prolijidad de cutículas y emprolijado de talones mediante torno, para lograr pies cuidados y prolijos.", "cash": "26.000", "list": "28.600", "time": "30'", "best": False},
+            {"name": "Belleza de Pies con Esmaltado Semipermanente o Tradicional", "desc": "Tratamiento estético que incluye cuidado de uñas, cutículas y talones mediante torno, finalizando con esmaltado a elección.", "cash": "30.000", "list": "33.000", "time": "60'", "best": False},
+            {"name": "Pedicuría sin Esmaltado", "desc": "Tratamiento específico para el cuidado de los pies que trabaja sobre uñas encarnadas, callosidades y onicomicosis, utilizando instrumental profesional y bisturí para tratar las durezas más profundas.", "cash": "35.000", "list": "38.500", "time": "50'", "best": False},
+            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "desc": "Tratamiento que trabaja sobre uñas encarnadas, callosidades y onicomicosis, mediante instrumental profesional y bisturí, finalizando con esmaltado a elección.", "cash": "38.000", "list": "41.800", "time": "60'", "best": False}
         ]},
         {"name": "Cuidado &amp; Relax", "items": [
             {"name": "Spa de Manos", "desc": "Experiencia de cuidado que combina exfoliación e hidratación para suavizar la piel y brindar una sensación de bienestar.", "cash": "19.000", "list": "20.900", "time": "30'", "best": True},
-            {"name": "Spa de Pies", "cash": "22.000", "list": "24.200", "time": "40'", "best": True},
+            {"name": "Spa de Pies", "desc": "Experiencia de cuidado que combina exfoliación e hidratación para suavizar la piel y brindar una sensación de bienestar.", "cash": "22.000", "list": "24.200", "time": "40'", "best": True},
             {"name": "Promo Spa Manos y Pies", "cash": "39.000", "list": "42.900", "time": "90'", "best": True}
         ]}
     ]},

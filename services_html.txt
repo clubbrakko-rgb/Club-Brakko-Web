@@ -1218,40 +1218,299 @@
                     </div>
                     <div class="menu-category" id="aparatologia">
                         <div class="category-header">
-                            <h3>Aparatología</h3>
+                            <h3>HIFU 12D MAX</h3>
                             <div class="line"></div>
                         </div>
+                        <p class="category-desc">Sistema de Rejuvenecimiento y Remodelación Corporal.<br>Indicado para quienes buscan:<br>• Prevenir y tratar arrugas.<br>• Más firmeza y tensado de la piel.<br>• Reducción de depósitos grasos.<br>• Estimular el colágeno sin procedimientos invasivos.</p>
+                        <p class="category-note"><strong>Próxima jornada: Miércoles 13/01</strong></p>
                         <div class="service-grid">
-                            <div class="service-card best-seller">
-                                <div class="service-name">HIFU 12D MAX</div>
+                            <div class="service-card">
+                                <div class="service-name">Rostro con Papada</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 25/08</div>
+                                    <div class="service-duration"></div>
                                     <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
+                                        <div class="price-cash">$63.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$69.300 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Láser ND YAG</div>
+                                <div class="service-name">Rostro, Papada, Cuello y Escote</div>
                                 
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 12/08</div>
+                                    <div class="service-duration"></div>
                                     <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
+                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$77.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Liposonix 18 Pro Max</div>
+                                <div class="service-name">Brazos</div>
                                 
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Abdomen Bajo</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$53.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$58.300 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Abdomen Completo</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$77.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Flancos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$49.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$53.900 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Muslos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$63.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$69.300 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Cara Interna de la Pierna</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$52.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$57.200 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Línea de Sostén</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$49.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$53.900 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Glúteos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$63.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$69.300 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Subglúteos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$52.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$57.200 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Pantalón de Montar</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$53.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$58.300 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card promo-badge">
+                                <div class="service-name">PROMO 20% OFF</div>
+                                <div class="service-desc">En la zona de menor valor haciendo 3 o más.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
                                         <div class="price-cash">Consultar <span></span></div>
                                         
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Liposonix 18 Pro Max</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">Tratamiento corporal no invasivo que utiliza tecnología de ultrasonido para trabajar sobre la grasa localizada y ayudar a modelar la silueta.<br>¿Qué beneficios tiene?<br>• Ayuda a reducir la grasa localizada.<br>• Mejora el contorno corporal.<br>• Trabaja zonas resistentes a la dieta y al ejercicio.<br>• Ayuda a definir y estilizar la figura.</p>
+                        <p class="category-note"><strong>Próxima jornada: Miércoles 20/01</strong></p>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">Abdomen Completo + Flancos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$66.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Abdomen Bajo</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$40.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$44.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Brazos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$40.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$44.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Tira de Corpiño</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$38.500 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Aductores</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$48.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$52.800 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Pantalón de Montar</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$48.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$52.800 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Glúteos y Subglúteos</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$60.500 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card promo-badge">
+                                <div class="service-name">Promociones por Cantidad de Zonas</div>
+                                <div class="service-desc">• 2 zonas: 10% OFF<br>• 3 zonas: 15% OFF</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">Consultar <span></span></div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Láser ND YAG</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">El Láser ND YAG es una tecnología versátil que permite tratar diferentes afecciones de manera segura y eficaz.</p>
+                        <p class="category-note"><strong>Próxima jornada: Martes 19/01</strong></p>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">Arañitas Vasculares</div>
+                                <div class="service-desc">Ayuda a disminuir la apariencia de pequeños vasos sanguíneos visibles en piernas y rostro.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">Consultar <span></span></div>
+                                        <div class="price-list">Según la zona a tratar</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Onicomicosis</div>
+                                <div class="service-desc">Tratamiento complementario para hongos en las uñas, contribuyendo a mejorar su aspecto y recuperación.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">Consultar <span></span></div>
+                                        <div class="price-list">Según la zona a tratar</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Manchas</div>
+                                <div class="service-desc">Ayuda a atenuar manchas superficiales y unificar el tono de la piel.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">Consultar <span></span></div>
+                                        <div class="price-list">Según la zona a tratar</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Peeling Hollywood</div>
+                                <div class="service-desc">Procedimiento facial no invasivo que utiliza una mascarilla de carbón activado y Láser ND YAG para limpiar profundamente la piel, mejorar la luminosidad, minimizar poros y dejar el rostro más uniforme y radiante.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$80.000 <span>Efectivo</span></div>
                                     </div>
                                 </div>
                             </div>

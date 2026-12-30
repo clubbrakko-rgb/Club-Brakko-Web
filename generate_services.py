@@ -156,10 +156,36 @@ data = [
         ]}
     ]},
     {"tab": "aparatologia", "title": "Aparatología", "categories": [
-        {"name": "Aparatología", "items": [
-            {"name": "HIFU 12D MAX", "cash": "Consultar", "list": "", "time": "25/08", "best": True},
-            {"name": "Láser ND YAG", "cash": "Consultar", "list": "", "time": "12/08", "best": False},
-            {"name": "Liposonix 18 Pro Max", "cash": "Consultar", "list": "", "time": "--", "best": False}
+        {"name": "HIFU 12D MAX", "desc": "Sistema de Rejuvenecimiento y Remodelación Corporal.<br>Indicado para quienes buscan:<br>• Prevenir y tratar arrugas.<br>• Más firmeza y tensado de la piel.<br>• Reducción de depósitos grasos.<br>• Estimular el colágeno sin procedimientos invasivos.", "note": "Próxima jornada: Miércoles 13/01", "items": [
+            {"name": "Rostro con Papada", "cash": "63.000", "list": "69.300", "time": "--", "best": False},
+            {"name": "Rostro, Papada, Cuello y Escote", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
+            {"name": "Brazos", "cash": "50.000", "list": "55.000", "time": "--", "best": False},
+            {"name": "Abdomen Bajo", "cash": "53.000", "list": "58.300", "time": "--", "best": False},
+            {"name": "Abdomen Completo", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
+            {"name": "Flancos", "cash": "49.000", "list": "53.900", "time": "--", "best": False},
+            {"name": "Muslos", "cash": "63.000", "list": "69.300", "time": "--", "best": False},
+            {"name": "Cara Interna de la Pierna", "cash": "52.000", "list": "57.200", "time": "--", "best": False},
+            {"name": "Línea de Sostén", "cash": "49.000", "list": "53.900", "time": "--", "best": False},
+            {"name": "Glúteos", "cash": "63.000", "list": "69.300", "time": "--", "best": False},
+            {"name": "Subglúteos", "cash": "52.000", "list": "57.200", "time": "--", "best": False},
+            {"name": "Pantalón de Montar", "cash": "53.000", "list": "58.300", "time": "--", "best": False},
+            {"name": "PROMO 20% OFF", "desc": "En la zona de menor valor haciendo 3 o más.", "cash": "Consultar", "list": "", "time": "--", "best": False, "promo": True}
+        ]},
+        {"name": "Liposonix 18 Pro Max", "desc": "Tratamiento corporal no invasivo que utiliza tecnología de ultrasonido para trabajar sobre la grasa localizada y ayudar a modelar la silueta.<br>¿Qué beneficios tiene?<br>• Ayuda a reducir la grasa localizada.<br>• Mejora el contorno corporal.<br>• Trabaja zonas resistentes a la dieta y al ejercicio.<br>• Ayuda a definir y estilizar la figura.", "note": "Próxima jornada: Miércoles 20/01", "items": [
+            {"name": "Abdomen Completo + Flancos", "cash": "60.000", "list": "66.000", "time": "--", "best": False},
+            {"name": "Abdomen Bajo", "cash": "40.000", "list": "44.000", "time": "--", "best": False},
+            {"name": "Brazos", "cash": "40.000", "list": "44.000", "time": "--", "best": False},
+            {"name": "Tira de Corpiño", "cash": "35.000", "list": "38.500", "time": "--", "best": False},
+            {"name": "Aductores", "cash": "48.000", "list": "52.800", "time": "--", "best": False},
+            {"name": "Pantalón de Montar", "cash": "48.000", "list": "52.800", "time": "--", "best": False},
+            {"name": "Glúteos y Subglúteos", "cash": "55.000", "list": "60.500", "time": "--", "best": False},
+            {"name": "Promociones por Cantidad de Zonas", "desc": "• 2 zonas: 10% OFF<br>• 3 zonas: 15% OFF", "cash": "Consultar", "list": "", "time": "--", "best": False, "promo": True}
+        ]},
+        {"name": "Láser ND YAG", "desc": "El Láser ND YAG es una tecnología versátil que permite tratar diferentes afecciones de manera segura y eficaz.", "note": "Próxima jornada: Martes 19/01", "items": [
+            {"name": "Arañitas Vasculares", "desc": "Ayuda a disminuir la apariencia de pequeños vasos sanguíneos visibles en piernas y rostro.", "cash": "Consultar", "list": "", "list_note": "Según la zona a tratar", "time": "--", "best": False},
+            {"name": "Onicomicosis", "desc": "Tratamiento complementario para hongos en las uñas, contribuyendo a mejorar su aspecto y recuperación.", "cash": "Consultar", "list": "", "list_note": "Según la zona a tratar", "time": "--", "best": False},
+            {"name": "Manchas", "desc": "Ayuda a atenuar manchas superficiales y unificar el tono de la piel.", "cash": "Consultar", "list": "", "list_note": "Según la zona a tratar", "time": "--", "best": False},
+            {"name": "Peeling Hollywood", "desc": "Procedimiento facial no invasivo que utiliza una mascarilla de carbón activado y Láser ND YAG para limpiar profundamente la piel, mejorar la luminosidad, minimizar poros y dejar el rostro más uniforme y radiante.", "cash": "80.000", "list": "", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "nutricion", "title": "Nutrición", "categories": [
@@ -248,7 +274,7 @@ def render_card(item, indent="                            "):
     best = ' promo-badge' if item.get("promo", False) else (' best-seller' if item.get("best", False) else '')
     cash = f'${item["cash"]}' if item["cash"] != 'Consultar' else 'Consultar'
     list_val = f'${item["list"]}' if item.get("list", "Consultar") != 'Consultar' else 'Consultar'
-    list_price = f'{list_val} <span>Lista</span>' if item.get("list", "") != '' else ''
+    list_price = f'{list_val} <span>Lista</span>' if item.get("list", "") != '' else item.get("list_note", "")
     time_icon = f'<i class="far fa-clock"></i> {item["time"]}' if item.get("time", "--") != '--' else ''
     desc_html = f'<div class="service-desc">{item["desc"]}</div>' if item.get("desc") else ''
     inner = indent + "    "

@@ -34,20 +34,21 @@ data = [
             {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False}
         ]},
         {"name": "Tratamientos Nutritivos", "items": [
-            {"name": "Biotina", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
-            {"name": "Cauterización Células Madres", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
-            {"name": "Baño de Crema Karseell", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
-            {"name": "Ampolla", "cash": "35.000", "list": "38.500", "time": "90'", "best": False}
+            {"name": "Biotina", "desc": "Fortalece la fibra del cabello, aporta brillo y ayuda a prevenir el quiebre.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
+            {"name": "Cauterización Células Madres", "desc": "Sella la fibra capilar aportando elasticidad, hidratación y reparación.", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
+            {"name": "Baño de Crema Karseell", "desc": "Combina la maca y el colágeno, aportando resistencia, brillo y una hidratación extrema de raíz a puntas.", "cash": "50.000", "list": "55.000", "time": "90'", "best": False, "promo": True},
+            {"name": "Ampolla", "desc": "Hidrata y nutre de una forma más profunda la fibra capilar, aportando brillo y sedosidad. Incluye lavado y secado.", "cash": "35.000", "list": "38.500", "time": "90'", "best": False}
         ]},
         {"name": "Tratamientos Alisantes", "items": [
-            {"name": "Alisado / Keratina (Desde)", "desc": "Con o sin formol", "cash": "80.000", "list": "88.000", "time": "120'", "best": False}
+            {"name": "Alisado (Desde)", "desc": "Ideal para bajar el frizz y volumen del cabello, dejándolo lacio.", "cash": "80.000", "list": "88.000", "time": "120'", "best": False},
+            {"name": "Keratina (Desde)", "desc": "Nutre el cabello, ayudando a reducir el frizz y el volumen, aportando suavidad y brillo.", "cash": "80.000", "list": "88.000", "time": "120'", "best": False}
         ]},
         {"name": "Otros Tratamientos", "items": [
             {"name": "Peinado para Fiestas (Desde)", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
             {"name": "Trenzas", "desc": "Incluye Lavado y Brushing", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
             {"name": "Lavado y Secado", "cash": "25.000", "list": "27.500", "time": "--", "best": False},
-            {"name": "Planchita", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
-            {"name": "Brushing", "cash": "35.000", "list": "38.500", "time": "--", "best": False}
+            {"name": "Planchita (Desde)", "cash": "45.000", "list": "49.500", "time": "--", "best": False},
+            {"name": "Brushing (Desde)", "cash": "35.000", "list": "38.500", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "pestanas-cejas", "title": "Pestañas y Cejas", "categories": [

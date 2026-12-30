@@ -629,7 +629,7 @@
                         <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Perfilado de Cejas</div>
-                                
+                                <div class="service-desc">Diseño y definición de cejas para lograr una forma armónica, respetando su estructura natural. Se realiza con pinza y perfilador para retirar únicamente los pelitos necesarios.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
                                     <div class="service-prices">
@@ -640,7 +640,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Perfilado de Cejas y Henna</div>
-                                
+                                <div class="service-desc">Incluye diseño y perfilado de cejas, acompañado de henna para aportar color y definición. Su efecto puede durar aproximadamente entre 7 y 14 días sobre la piel y hasta 4 semanas en el vello, dependiendo del tipo de piel y los cuidados posteriores.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 45'</div>
                                     <div class="service-prices">
@@ -662,7 +662,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Laminado de Cejas y Perfilado + Henna</div>
-                                
+                                <div class="service-desc">Tratamiento que combina laminado, diseño y perfilado de cejas con aplicación de henna para lograr una mirada más definida y unas cejas prolijas y estilizadas.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
@@ -673,7 +673,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Microblading</div>
-                                
+                                <div class="service-desc">Técnica de maquillaje semipermanente que consiste en realizar trazos finos similares al vello natural, para definir, rellenar y dar mayor densidad visual a las cejas.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
                                     <div class="service-prices">
@@ -766,7 +766,7 @@
                                 <div class="service-name">Dermapen + Activos Personalizados</div>
                                 <div class="service-desc">Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"></div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$60.000 <span>Efectivo</span></div>
                                         <div class="price-list">$66.000 <span>Lista</span></div>
@@ -788,7 +788,7 @@
                                 <div class="service-name">Dermapen + PDRN Salmon</div>
                                 <div class="service-desc">Tratamiento de microneedling con PDRN, orientado a revitalizar la piel y mejorar progresivamente su aspecto y uniformidad.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"></div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$70.000 <span>Efectivo</span></div>
                                         <div class="price-list">$77.000 <span>Lista</span></div>
@@ -799,7 +799,7 @@
                                 <div class="service-name">Collagenina</div>
                                 <div class="service-desc">Tratamiento premium de acción reafirmante con colágeno suizo/italiano, orientado a mejorar la firmeza y elasticidad de la piel.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"></div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$70.000 <span>Efectivo</span></div>
                                         <div class="price-list">$77.000 <span>Lista</span></div>
@@ -810,7 +810,7 @@
                                 <div class="service-name">Fillerina</div>
                                 <div class="service-desc">Tratamiento rejuvenecedor a base de 12 ácidos hialurónicos, enfocado en mejorar la hidratación y apariencia de la piel.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"></div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$70.000 <span>Efectivo</span></div>
                                         <div class="price-list">$77.000 <span>Lista</span></div>

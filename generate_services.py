@@ -77,11 +77,11 @@ data = [
             {"name": "Service Tecnológicas 6D", "cash": "53.000", "list": "58.300", "time": "120'", "best": False}
         ]},
         {"name": "Cejas", "items": [
-            {"name": "Perfilado de Cejas", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
-            {"name": "Perfilado de Cejas y Henna", "cash": "31.000", "list": "34.100", "time": "45'", "best": False},
+            {"name": "Perfilado de Cejas", "desc": "Diseño y definición de cejas para lograr una forma armónica, respetando su estructura natural. Se realiza con pinza y perfilador para retirar únicamente los pelitos necesarios.", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
+            {"name": "Perfilado de Cejas y Henna", "desc": "Incluye diseño y perfilado de cejas, acompañado de henna para aportar color y definición. Su efecto puede durar aproximadamente entre 7 y 14 días sobre la piel y hasta 4 semanas en el vello, dependiendo del tipo de piel y los cuidados posteriores.", "cash": "31.000", "list": "34.100", "time": "45'", "best": False},
             {"name": "Laminado de Cejas y Perfilado", "desc": "Ordena, direcciona y estiliza los pelitos de las cejas, logrando una apariencia más definida.", "cash": "35.000", "list": "38.500", "time": "60'", "best": False},
-            {"name": "Laminado de Cejas y Perfilado + Henna", "cash": "42.000", "list": "46.200", "time": "60'", "best": False},
-            {"name": "Microblading", "cash": "Consultar", "list": "", "time": "--", "best": False}
+            {"name": "Laminado de Cejas y Perfilado + Henna", "desc": "Tratamiento que combina laminado, diseño y perfilado de cejas con aplicación de henna para lograr una mirada más definida y unas cejas prolijas y estilizadas.", "cash": "42.000", "list": "46.200", "time": "60'", "best": False},
+            {"name": "Microblading", "desc": "Técnica de maquillaje semipermanente que consiste en realizar trazos finos similares al vello natural, para definir, rellenar y dar mayor densidad visual a las cejas.", "cash": "Consultar", "list": "", "time": "--", "best": False}
         ]},
         {"name": "Combos", "items": [
             {"name": "Lifting Completo + Laminado + Perfilado", "cash": "65.000", "list": "71.500", "time": "90'", "best": False},
@@ -94,11 +94,11 @@ data = [
             {"name": "Higiene Facial + Dermaplaning", "desc": "Exfoliación superficial con bisturí que elimina células muertas y vello fino, dejando la piel más suave, lisa y luminosa.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Higiene Facial + Radiofrecuencia", "desc": "Combina higiene facial con radiofrecuencia para estimular la producción de colágeno y mejorar la firmeza y elasticidad de la piel.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Peeling de Verano", "desc": "Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},
-            {"name": "Dermapen + Activos Personalizados", "desc": "Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.", "cash": "60.000", "list": "66.000", "time": "--", "best": False},
+            {"name": "Dermapen + Activos Personalizados", "desc": "Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Dermapen + Exoxomas", "desc": "Microneedling combinado con exoxomas para acompañar la renovación cutánea y mejorar la textura y luminosidad.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
-            {"name": "Dermapen + PDRN Salmon", "desc": "Tratamiento de microneedling con PDRN, orientado a revitalizar la piel y mejorar progresivamente su aspecto y uniformidad.", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
-            {"name": "Collagenina", "desc": "Tratamiento premium de acción reafirmante con colágeno suizo/italiano, orientado a mejorar la firmeza y elasticidad de la piel.", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
-            {"name": "Fillerina", "desc": "Tratamiento rejuvenecedor a base de 12 ácidos hialurónicos, enfocado en mejorar la hidratación y apariencia de la piel.", "cash": "70.000", "list": "77.000", "time": "--", "best": False},
+            {"name": "Dermapen + PDRN Salmon", "desc": "Tratamiento de microneedling con PDRN, orientado a revitalizar la piel y mejorar progresivamente su aspecto y uniformidad.", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
+            {"name": "Collagenina", "desc": "Tratamiento premium de acción reafirmante con colágeno suizo/italiano, orientado a mejorar la firmeza y elasticidad de la piel.", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
+            {"name": "Fillerina", "desc": "Tratamiento rejuvenecedor a base de 12 ácidos hialurónicos, enfocado en mejorar la hidratación y apariencia de la piel.", "cash": "70.000", "list": "77.000", "time": "90'", "best": False},
             {"name": "Hidratación de Labios", "desc": "Tratamiento adicional para sumar a cualquiera de tus sesiones y aportar hidratación y suavidad a los labios.", "cash": "30.000", "list": "33.000", "time": "30'", "best": False}
         ]},
         {"name": "Tratamientos Corporales", "items": [

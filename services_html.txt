@@ -1056,66 +1056,22 @@
                             <div class="line"></div>
                         </div>
                         <div class="service-grid">
-                            <div class="service-card best-seller">
-                                <div class="service-name">Reiki con Cristales y Péndulo</div>
-                                
+                            <div class="service-card">
+                                <div class="service-name">Reiki y Piedras</div>
+                                <div class="service-desc">Sesión de armonización energética que combina Reiki y cristales para favorecer la relajación y el bienestar integral.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$38.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$41.800 <span>Lista</span></div>
+                                        <div class="price-cash">$48.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$52.800 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Registros Akáshicos</div>
-                                
+                                <div class="service-desc">Espacio de conexión espiritual para recibir orientación, explorar aprendizajes, patrones y situaciones personales.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$45.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$49.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Péndulo Hebreo</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$38.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Carta Natal</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$77.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Revolución Solar</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$80.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$88.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Astrología + Tarot + Oráculos</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$60.000 <span>Efectivo</span></div>
                                         <div class="price-list">$66.000 <span>Lista</span></div>
@@ -1124,23 +1080,34 @@
                             </div>
                             <div class="service-card best-seller">
                                 <div class="service-name">Carta Numerológica</div>
-                                
+                                <div class="service-desc">Herramienta de autoconocimiento que, a partir de tu fecha de nacimiento y nombre completo, revela tu energía personal, tus potenciales y los desafíos que venís a atravesar.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$35.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$38.500 <span>Lista</span></div>
+                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Reiki + Péndulo + Piedras + Visualizaciones</div>
+                                <div class="service-desc">Combinación de distintas herramientas energéticas para trabajar la armonización, la relajación y la conexión personal.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$62.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$68.200 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card best-seller">
-                                <div class="service-name">Cosmetología Holística</div>
-                                
+                                <div class="service-name">Rito del Útero + Linaje Paterno + Niño Interior</div>
+                                <div class="service-desc">Encuentro de conexión y trabajo interior para explorar vínculos familiares, experiencias de la infancia y patrones emocionales, desde el autoconocimiento y la reflexión.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> Mín. 90' (puede extenderse)</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                        <div class="price-cash">$75.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$82.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -1152,17 +1119,6 @@
                         <div class="service-grid">
                             <div class="service-card">
                                 <div class="service-name">Maquillaje Social, Quinceañeras / Novias / Madrinas</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Giftcards con Productos y Servicios</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>

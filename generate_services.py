@@ -133,18 +133,14 @@ data = [
     ]},
     {"tab": "holistico", "title": "Holístico & Extras", "categories": [
         {"name": "Servicios Holísticos", "items": [
-            {"name": "Reiki con Cristales y Péndulo", "cash": "38.000", "list": "41.800", "time": "90'", "best": True},
-            {"name": "Registros Akáshicos", "cash": "45.000", "list": "49.500", "time": "90'", "best": False},
-            {"name": "Péndulo Hebreo", "cash": "35.000", "list": "38.500", "time": "90'", "best": True},
-            {"name": "Carta Natal", "cash": "70.000", "list": "77.000", "time": "60'", "best": True},
-            {"name": "Revolución Solar", "cash": "80.000", "list": "88.000", "time": "60'", "best": False},
-            {"name": "Astrología + Tarot + Oráculos", "cash": "60.000", "list": "66.000", "time": "60'", "best": True},
-            {"name": "Carta Numerológica", "cash": "35.000", "list": "38.500", "time": "60'", "best": True},
-            {"name": "Cosmetología Holística", "cash": "50.000", "list": "55.000", "time": "90'", "best": True}
+            {"name": "Reiki y Piedras", "desc": "Sesión de armonización energética que combina Reiki y cristales para favorecer la relajación y el bienestar integral.", "cash": "48.000", "list": "52.800", "time": "90'", "best": False},
+            {"name": "Registros Akáshicos", "desc": "Espacio de conexión espiritual para recibir orientación, explorar aprendizajes, patrones y situaciones personales.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
+            {"name": "Carta Numerológica", "desc": "Herramienta de autoconocimiento que, a partir de tu fecha de nacimiento y nombre completo, revela tu energía personal, tus potenciales y los desafíos que venís a atravesar.", "cash": "50.000", "list": "55.000", "time": "60'", "best": True},
+            {"name": "Reiki + Péndulo + Piedras + Visualizaciones", "desc": "Combinación de distintas herramientas energéticas para trabajar la armonización, la relajación y la conexión personal.", "cash": "62.000", "list": "68.200", "time": "90'", "best": False},
+            {"name": "Rito del Útero + Linaje Paterno + Niño Interior", "desc": "Encuentro de conexión y trabajo interior para explorar vínculos familiares, experiencias de la infancia y patrones emocionales, desde el autoconocimiento y la reflexión.", "cash": "75.000", "list": "82.500", "time": "Mín. 90' (puede extenderse)", "best": True}
         ]},
         {"name": "Servicios Adicionales", "items": [
-            {"name": "Maquillaje Social, Quinceañeras / Novias / Madrinas", "cash": "Consultar", "list": "", "time": "--", "best": False},
-            {"name": "Giftcards con Productos y Servicios", "cash": "Consultar", "list": "", "time": "--", "best": False}
+            {"name": "Maquillaje Social, Quinceañeras / Novias / Madrinas", "cash": "Consultar", "list": "", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "depilacion", "title": "Depilación Láser", "categories": [

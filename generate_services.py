@@ -3,21 +3,23 @@ import json
 data = [
     {"tab": "manos-pies", "title": "Manos y Pies", "categories": [
         {"name": "Manicuría", "items": [
-            {"name": "Manicuría con Esmaltado Tradicional", "cash": "25.000", "list": "27.500", "time": "45'", "best": False},
-            {"name": "Manicuría con Esmaltado Semipermanente", "cash": "26.000", "list": "28.600", "time": "60'", "best": False},
-            {"name": "Kapping", "cash": "36.000", "list": "39.600", "time": "90'", "best": False},
-            {"name": "Service Esculpidas (Gel, Polygel)", "cash": "38.000", "list": "41.800", "time": "90'", "best": False},
-            {"name": "Full Set Esculpidas (Gel, Polygel)", "cash": "41.000", "list": "42.900", "time": "120'", "best": False},
-            {"name": "Manicuría sin Esmaltado", "cash": "22.000", "list": "24.200", "time": "30'", "best": False},
-            {"name": "Soft Gel", "cash": "38.000", "list": "41.800", "time": "90'", "best": False},
-            {"name": "Spa de Manos", "cash": "19.000", "list": "20.900", "time": "30'", "best": True}
+            {"name": "Manicuría sin Esmaltado", "desc": "Tratamiento de cuidado y prolijidad de las uñas naturales, incluyendo limado y trabajo de cutículas, sin aplicación de esmalte.", "cash": "22.000", "list": "24.200", "time": "30'", "best": False},
+            {"name": "Manicuría con Esmaltado Tradicional", "desc": "Cuidado y embellecimiento de las uñas naturales, con limado, prolijidad de cutículas y esmaltado tradicional.", "cash": "25.000", "list": "27.500", "time": "45'", "best": False},
+            {"name": "Manicuría con Esmaltado Semipermanente", "desc": "Esmaltado de larga duración que aporta brillo y color a tus uñas, con un acabado prolijo y resistente.", "cash": "26.000", "list": "28.600", "time": "60'", "best": False},
+            {"name": "Kapping", "desc": "Refuerzo de la uña natural mediante una capa de gel que aporta mayor resistencia y ayuda a prevenir quiebres.", "cash": "36.000", "list": "39.600", "time": "90'", "best": False},
+            {"name": "Service Esculpidas (Gel, Polygel)", "desc": "Mantenimiento del service, renovando el crecimiento y devolviendo a las uñas un acabado prolijo y uniforme.", "cash": "38.000", "list": "41.800", "time": "90'", "best": False},
+            {"name": "Soft Gel", "desc": "Sistema de extensiones con tips que permite lograr uñas más largas, uniformes y con un acabado natural.", "cash": "38.000", "list": "41.800", "time": "90'", "best": False},
+            {"name": "Full Set Esculpidas (Gel, Polygel)", "desc": "Extensión de uñas para lograr el largo y la forma deseados, con un acabado personalizado.", "cash": "41.000", "list": "42.900", "time": "120'", "best": False}
         ]},
         {"name": "Estética de Pies", "items": [
             {"name": "Belleza de Pies sin Esmaltado", "cash": "26.000", "list": "28.600", "time": "30'", "best": False},
             {"name": "Belleza de Pies con Esmaltado Semipermanente o Tradicional", "cash": "30.000", "list": "33.000", "time": "60'", "best": False},
-            {"name": "Spa de Pies", "cash": "22.000", "list": "24.200", "time": "40'", "best": True},
             {"name": "Pedicuría sin Esmaltado", "cash": "35.000", "list": "38.500", "time": "50'", "best": False},
-            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "cash": "38.000", "list": "41.800", "time": "60'", "best": False},
+            {"name": "Pedicuría con Esmaltado Semipermanente o Tradicional", "cash": "38.000", "list": "41.800", "time": "60'", "best": False}
+        ]},
+        {"name": "Cuidado &amp; Relax", "items": [
+            {"name": "Spa de Manos", "desc": "Experiencia de cuidado que combina exfoliación e hidratación para suavizar la piel y brindar una sensación de bienestar.", "cash": "19.000", "list": "20.900", "time": "30'", "best": True},
+            {"name": "Spa de Pies", "cash": "22.000", "list": "24.200", "time": "40'", "best": True},
             {"name": "Promo Spa Manos y Pies", "cash": "39.000", "list": "42.900", "time": "90'", "best": True}
         ]}
     ]},
@@ -31,7 +33,7 @@ data = [
         {"name": "Tintura/Decoloración", "items": [
             {"name": "Tintura (Desde)", "desc": "Alfaparf / L'Oreal Majirel / Tinturas sin Amoniaco", "cash": "50.000", "list": "75.900", "time": "120'", "best": False, "promo": True},
             {"name": "Reflejos Hombre Desde", "cash": "85.000", "list": "93.500", "time": "--", "best": False},
-            {"name": "Reflejos / Mechas / Balayage", "cash": "170.000", "list": "187.000", "time": "--", "best": False}
+            {"name": "Reflejos / Mechas / Balayage (Desde)", "cash": "170.000", "list": "187.000", "time": "--", "best": False}
         ]},
         {"name": "Tratamientos Nutritivos", "items": [
             {"name": "Biotina", "desc": "Fortalece la fibra del cabello, aporta brillo y ayuda a prevenir el quiebre.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
@@ -88,7 +90,7 @@ data = [
     ]},
     {"tab": "cosmiatria", "title": "Cosmiatría", "categories": [
         {"name": "Tratamientos Faciales", "items": [
-            {"name": "Higiene Facial", "desc": "Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
+            {"name": "Higiene Facial + Ozonoterapia", "desc": "Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad", "cash": "50.000", "list": "55.000", "time": "90'", "best": True},
             {"name": "Higiene Facial + Dermaplaning", "desc": "Exfoliación superficial con bisturí que elimina células muertas y vello fino, dejando la piel más suave, lisa y luminosa.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Higiene Facial + Radiofrecuencia", "desc": "Combina higiene facial con radiofrecuencia para estimular la producción de colágeno y mejorar la firmeza y elasticidad de la piel.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
             {"name": "Peeling de Verano", "desc": "Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.", "cash": "55.000", "list": "60.500", "time": "90'", "best": False},

@@ -29,8 +29,19 @@
                         </div>
                         <div class="service-grid">
                             <div class="service-card">
+                                <div class="service-name">Manicuría sin Esmaltado</div>
+                                <div class="service-desc">Tratamiento de cuidado y prolijidad de las uñas naturales, incluyendo limado y trabajo de cutículas, sin aplicación de esmalte.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$22.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$24.200 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
                                 <div class="service-name">Manicuría con Esmaltado Tradicional</div>
-                                
+                                <div class="service-desc">Cuidado y embellecimiento de las uñas naturales, con limado, prolijidad de cutículas y esmaltado tradicional.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 45'</div>
                                     <div class="service-prices">
@@ -41,7 +52,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Manicuría con Esmaltado Semipermanente</div>
-                                
+                                <div class="service-desc">Esmaltado de larga duración que aporta brillo y color a tus uñas, con un acabado prolijo y resistente.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
                                     <div class="service-prices">
@@ -52,7 +63,7 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Kapping</div>
-                                
+                                <div class="service-desc">Refuerzo de la uña natural mediante una capa de gel que aporta mayor resistencia y ayuda a prevenir quiebres.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
@@ -63,7 +74,18 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Service Esculpidas (Gel, Polygel)</div>
-                                
+                                <div class="service-desc">Mantenimiento del service, renovando el crecimiento y devolviendo a las uñas un acabado prolijo y uniforme.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$38.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$41.800 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Soft Gel</div>
+                                <div class="service-desc">Sistema de extensiones con tips que permite lograr uñas más largas, uniformes y con un acabado natural.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
@@ -74,45 +96,12 @@
                             </div>
                             <div class="service-card">
                                 <div class="service-name">Full Set Esculpidas (Gel, Polygel)</div>
-                                
+                                <div class="service-desc">Extensión de uñas para lograr el largo y la forma deseados, con un acabado personalizado.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 120'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$41.000 <span>Efectivo</span></div>
                                         <div class="price-list">$42.900 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Manicuría sin Esmaltado</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$22.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$24.200 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Soft Gel</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$38.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$41.800 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Spa de Manos</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$19.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$20.900 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -144,17 +133,6 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Spa de Pies</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 40'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$22.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$24.200 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
                             <div class="service-card">
                                 <div class="service-name">Pedicuría sin Esmaltado</div>
                                 
@@ -174,6 +152,34 @@
                                     <div class="service-prices">
                                         <div class="price-cash">$38.000 <span>Efectivo</span></div>
                                         <div class="price-list">$41.800 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Cuidado &amp; Relax</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
+                            <div class="service-card best-seller">
+                                <div class="service-name">Spa de Manos</div>
+                                <div class="service-desc">Experiencia de cuidado que combina exfoliación e hidratación para suavizar la piel y brindar una sensación de bienestar.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$19.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$20.900 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card best-seller">
+                                <div class="service-name">Spa de Pies</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 40'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$22.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$24.200 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -269,7 +275,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Reflejos / Mechas / Balayage</div>
+                                <div class="service-name">Reflejos / Mechas / Balayage (Desde)</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
@@ -713,7 +719,7 @@
                         </div>
                         <div class="service-grid">
                             <div class="service-card best-seller">
-                                <div class="service-name">Higiene Facial</div>
+                                <div class="service-name">Higiene Facial + Ozonoterapia</div>
                                 <div class="service-desc">Higienización profunda, extracciones según necesidad de la piel y máscara personalizada. Ayuda a eliminar impurezas y mejorar la luminosidad</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>

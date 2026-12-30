@@ -216,42 +216,42 @@ data = [
     {"tab": "gift-cards", "title": "Gift Cards", "categories": [
         {"columns": [
             {"name": "Combo 1", "items": [
-                {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "47.300", "time": "--", "best": False}
             ]},
             {"name": "Combo 2", "items": [
-                {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Lifting Japones", "cash": "44.000", "list": "48.400", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [
             {"name": "Combo 3", "items": [
-                {"name": "Spa de Manos y Pies + Aromaterapia", "cash": "43.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Manicuria con semi + Belleza de pies con semi", "cash": "56.000", "list": "61.600", "time": "--", "best": False}
             ]},
             {"name": "Combo 4", "items": [
-                {"name": "Sesion de Reiki + Pendulo + Visualizaciones", "cash": "62.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Masaje Premium (90 min.)", "cash": "60.000", "list": "66.000", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [
             {"name": "Combo 5", "items": [
-                {"name": "Masaje Relajante + Spa de Manos y Pies", "cash": "83.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Sesion de Reiki + Pendulo + Visualizaciones", "cash": "62.000", "list": "68.200", "time": "--", "best": False}
             ]},
             {"name": "Combo 6", "items": [
-                {"name": "Peeling Hollywood", "cash": "80.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Lifting de Pestañas + Masajes Podales", "cash": "62.000", "list": "68.200", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [
             {"name": "Combo 7", "items": [
-                {"name": "Higiene Facial con Ozonoterapia + Masajes Podales", "cash": "72.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Higiene Facial con Ozonoterapia + Masajes Podales", "cash": "72.000", "list": "79.200", "time": "--", "best": False}
             ]},
             {"name": "Combo 8", "items": [
-                {"name": "Lifting Japones", "cash": "44.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Peeling Hollywood", "cash": "80.000", "list": "88.000", "time": "--", "best": False}
             ]}
         ]},
         {"columns": [
             {"name": "Combo 9", "items": [
-                {"name": "Lifting de Pestañas + Masajes Podales", "cash": "62.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Masaje Relajante + Spa de Manos y Pies", "cash": "83.000", "list": "91.300", "time": "--", "best": False}
             ]},
             {"name": "Combo 10", "items": [
-                {"name": "Manicuria con semi + Belleza de pies con semi", "cash": "56.000", "list": "Consultar", "time": "--", "best": False}
+                {"name": "Higiene Facial + Reflexologia", "cash": "94.000", "list": "103.400", "time": "--", "best": False}
             ]}
         ]}
     ]},

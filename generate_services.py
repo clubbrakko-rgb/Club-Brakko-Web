@@ -121,6 +121,14 @@ data = [
         {"name": "Corporales y Estéticos", "items": [
             {"name": "Drenaje Linfático", "desc": "Masaje suave y ligero que trabaja sobre el sistema circulatorio, ayudando a movilizar los líquidos del organismo y eliminar sustancias acumuladas.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
             {"name": "Maderoterapia", "desc": "Masaje realizado con instrumentos de madera, ideal para trabajar la celulitis, tonificar el cuerpo y complementar los tratamientos corporales.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False}
+        ]},
+        {"name": "Combos", "desc": "Cada combo es por zona.", "items": [
+            {"name": "Full Reductor", "desc": "• 20 min de maderoterapia: ayuda a moldear y trabajar la zona.<br>• 20 min de drenaje: favorece la eliminación de líquidos y toxinas.<br>• 20 min de electrodos: ayuda a tonificar y reafirmar el músculo.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Express Modelador", "desc": "• 20 min de maderoterapia.<br>• 10 min de electrodos.", "cash": "34.000", "list": "37.400", "time": "30'", "best": False}
+        ]},
+        {"name": "Packs", "items": [
+            {"name": "4 Sesiones Full Reductor", "cash": "150.000", "list": "165.000", "time": "--", "best": False},
+            {"name": "4 Sesiones Express", "cash": "110.000", "list": "121.000", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "holistico", "title": "Holístico & Extras", "categories": [

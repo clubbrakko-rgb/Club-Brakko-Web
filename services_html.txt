@@ -992,6 +992,63 @@
                                 </div>
                             </div>
                         </div><br>
+                        <div class="category-header">
+                            <h3>Combos</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">Cada combo es por zona.</p>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">Full Reductor</div>
+                                <div class="service-desc">• 20 min de maderoterapia: ayuda a moldear y trabajar la zona.<br>• 20 min de drenaje: favorece la eliminación de líquidos y toxinas.<br>• 20 min de electrodos: ayuda a tonificar y reafirmar el músculo.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 60'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$44.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$48.400 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Express Modelador</div>
+                                <div class="service-desc">• 20 min de maderoterapia.<br>• 10 min de electrodos.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$34.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$37.400 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Packs</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">4 Sesiones Full Reductor</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$150.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$165.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">4 Sesiones Express</div>
+                                
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$110.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$121.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
                     </div>
                     <div class="menu-category" id="holistico">
                         <div class="category-header">

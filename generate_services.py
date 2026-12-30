@@ -144,9 +144,15 @@ data = [
         ]}
     ]},
     {"tab": "depilacion", "title": "Depilación Láser", "categories": [
-        {"name": "Tratamiento realizado con equipo Alma Soprano Ice ORIGINAL", "items": [
-            {"name": "Próxima Jornada: 25/08", "cash": "Consultar", "list": "", "time": "--", "best": True},
-            {"name": "Combos y Precios (Esperando imagen)", "cash": "Consultar", "list": "", "time": "--", "best": False}
+        {"name": "Alma Soprano Ice Original", "desc": "Una de las tecnologías más reconocidas por su eficacia, comodidad y seguridad. El tratamiento ayuda a reducir hasta un 90% del vello de forma progresiva, dejando la piel cada vez más suave.", "note": "Próximas jornadas: Martes 19/01 y Miércoles 20/01", "items": []},
+        {"name": "Combos y Precios", "desc": "Promociones y combos disponibles:", "footer": "¡También podés armar tu propio combo! Superando las tres zonas tenés un 15% de descuento en el total.", "items": [
+            {"name": "Promo 1", "desc": "Pierna completa + cavado completo + tira de cola", "cash": "45.000", "list": "", "time": "--", "best": False},
+            {"name": "Promo 2", "desc": "Pierna completa + axilas + bozo", "cash": "36.500", "list": "", "time": "--", "best": False},
+            {"name": "Promo 3", "desc": "Bozo + Mentón y cuello + axilas", "cash": "26.400", "list": "", "time": "--", "best": False},
+            {"name": "Promo 4", "desc": "Abdomen completo + espalda completa + pecho", "cash": "43.400", "list": "", "time": "--", "best": False},
+            {"name": "Promo 5", "desc": "Pierna completa + cavado completo + tira de cola + axilas + bozo + mentón", "cash": "65.900", "list": "", "time": "--", "best": False},
+            {"name": "Promo 6", "desc": "Brazo completo + Abdomen + pierna completa", "cash": "47.600", "list": "", "time": "--", "best": False},
+            {"name": "Promo 7", "desc": "Cavado bikini + axilas + bozo", "cash": "25.500", "list": "", "time": "--", "best": False}
         ]}
     ]},
     {"tab": "aparatologia", "title": "Aparatología", "categories": [
@@ -284,15 +290,19 @@ for i, tab in enumerate(data):
             html += "                        </div><br>\n"
             continue
         cat_desc = f'                        <p class="category-desc">{cat["desc"]}</p>\n' if cat.get("desc") else ''
+        cat_note = f'                        <p class="category-note"><strong>{cat["note"]}</strong></p>\n' if cat.get("note") else ''
         html += f"""                        <div class="category-header">
                             <h3>{cat["name"]}</h3>
                             <div class="line"></div>
                         </div>
-{cat_desc}                        <div class="service-grid">
-"""
-        for item in cat["items"]:
-            html += render_card(item)
-        html += "                        </div><br>\n"
+{cat_desc}{cat_note}"""
+        if cat["items"]:
+            html += '                        <div class="service-grid">\n'
+            for item in cat["items"]:
+                html += render_card(item)
+            html += "                        </div><br>\n"
+        if cat.get("footer"):
+            html += f'                        <p class="category-note"><strong>{cat["footer"]}</strong></p>\n'
     html += "                    </div>\n"
 
 html += """                </div>

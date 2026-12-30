@@ -705,14 +705,14 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="service-card best-seller">
-                                <div class="service-name">Peeling Verano</div>
-                                
+                            <div class="service-card">
+                                <div class="service-name">Peeling de Verano</div>
+                                <div class="service-desc">Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$60.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -739,8 +739,8 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Higiene Premium con Dermaplaning</div>
-                                
+                                <div class="service-name">Higiene Facial + Dermaplaning</div>
+                                <div class="service-desc">Exfoliación superficial con bisturí que elimina células muertas y vello fino, dejando la piel más suave, lisa y luminosa.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
@@ -750,13 +750,13 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Radiofrecuencia Facial</div>
-                                
+                                <div class="service-name">Higiene Facial + Radiofrecuencia</div>
+                                <div class="service-desc">Combina higiene facial con radiofrecuencia para estimular la producción de colágeno y mejorar la firmeza y elasticidad de la piel.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$50.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$55.000 <span>Lista</span></div>
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$66.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>

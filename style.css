@@ -380,6 +380,38 @@ h1, h2, h3, h4 {
     gap: 20px;
 }
 
+.service-grid.compact-service-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.compact-service-grid .service-card {
+    padding: 14px 16px;
+}
+
+.compact-service-grid .service-name {
+    font-size: 0.98rem;
+    margin-bottom: 0;
+    padding-right: 0;
+}
+
+.compact-service-grid .service-details-row {
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+.compact-service-grid .price-cash {
+    font-size: 1.05rem;
+}
+
+.compact-service-grid .price-list {
+    font-size: 0.8rem;
+}
+
+.compact-service-grid .service-card.promo-wide {
+    grid-column: 1 / -1;
+}
+
 .combo-pair-grid {
     align-items: stretch;
 }
@@ -642,6 +674,7 @@ footer {
 /* --- Responsive --- */
 @media (max-width: 900px) {
     .service-grid { grid-template-columns: 1fr; }
+    .service-grid.compact-service-grid { grid-template-columns: repeat(2, 1fr); }
     .menu-content { padding: 20px; }
     .appointment-card {
         grid-template-columns: 1fr;
@@ -650,6 +683,10 @@ footer {
     .hero-content h1 {
         font-size: 3rem;
     }
+}
+
+@media (max-width: 560px) {
+    .service-grid.compact-service-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 768px) {

@@ -1951,18 +1951,22 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="service-card">
-                                <div class="service-name">Tai Chi</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> Sáb 10hs</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
                         </div><br>
+                        <div class="category-header">
+                            <h3>Yoga</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">Clases combinadas de Hatha Yoga, Yoga con elementos y Esferodinamia.<br>Martes y Jueves 9 hs, 17 hs y 18.30 hs.<br>Duración: 1 hora 15´.</p>
+                        <div class="category-header">
+                            <h3>Yoga + Esferodinamia</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">Clase combinada con ambas disciplinas.<br>Miércoles 18.30 hs.<br>Duración: 1 hora 15´.</p>
+                        <div class="category-header">
+                            <h3>Esferodinamia / Esferokinesis</h3>
+                            <div class="line"></div>
+                        </div>
+                        <p class="category-desc">Movimiento sobre esferas, clases combinadas, suaves, dinámicas, con elementos. Disciplina integral a conciencia y divertida.<br>Viernes 18.30 hs.<br>Duración: 1 hora 15´.</p>
                     </div>
                 </div>
             </div>

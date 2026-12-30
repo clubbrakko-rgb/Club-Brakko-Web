@@ -258,9 +258,11 @@ data = [
     {"tab": "actividades", "title": "Nuestras Actividades", "categories": [
         {"name": "Clases", "items": [
             {"name": "Yoga", "cash": "Consultar", "list": "", "time": "Mar y Jue 9hs, 17hs y 18.30hs", "best": False},
-            {"name": "Esferodinamia", "cash": "Consultar", "list": "", "time": "Mié y Vie 18.30hs", "best": False},
-            {"name": "Tai Chi", "cash": "Consultar", "list": "", "time": "Sáb 10hs", "best": False}
-        ]}
+            {"name": "Esferodinamia", "cash": "Consultar", "list": "", "time": "Mié y Vie 18.30hs", "best": False}
+        ]},
+        {"name": "Yoga", "desc": "Clases combinadas de Hatha Yoga, Yoga con elementos y Esferodinamia.<br>Martes y Jueves 9 hs, 17 hs y 18.30 hs.<br>Duración: 1 hora 15´.", "items": []},
+        {"name": "Yoga + Esferodinamia", "desc": "Clase combinada con ambas disciplinas.<br>Miércoles 18.30 hs.<br>Duración: 1 hora 15´.", "items": []},
+        {"name": "Esferodinamia / Esferokinesis", "desc": "Movimiento sobre esferas, clases combinadas, suaves, dinámicas, con elementos. Disciplina integral a conciencia y divertida.<br>Viernes 18.30 hs.<br>Duración: 1 hora 15´.", "items": []}
     ]}
 ]
 

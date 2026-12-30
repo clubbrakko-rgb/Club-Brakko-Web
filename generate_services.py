@@ -53,15 +53,18 @@ data = [
     ]},
     {"tab": "pestanas-cejas", "title": "Pestañas y Cejas", "categories": [
         {"name": "Pestañas", "items": [
-            {"name": "Lifting de Pestañas + Tinte y Botox", "cash": "40.000", "list": "44.000", "time": "60'", "best": False}
+            {"name": "Lifting de Pestañas + Tinte y Botox", "desc": "Realza la curvatura natural de las pestañas, aportando definición y un aspecto más elevado", "cash": "40.000", "list": "44.000", "time": "60'", "best": False}
         ]},
         {"name": "Extensiones", "items": [
-            {"name": "Full Service Clásicas", "cash": "42.000", "list": "46.200", "time": "120'", "best": False},
-            {"name": "Service Clásicas", "cash": "40.000", "list": "44.000", "time": "90'", "best": False},
-            {"name": "Full Service Efecto Rimmel", "cash": "44.000", "list": "48.400", "time": "120'", "best": False},
-            {"name": "Service Efecto Rimmel", "cash": "43.000", "list": "47.300", "time": "90'", "best": False},
-            {"name": "Full Volumen", "cash": "50.000", "list": "55.000", "time": "120'", "best": False},
-            {"name": "Service Volumen", "cash": "48.000", "list": "52.800", "time": "120'", "best": False},
+            {"name": "Full Service Clásicas", "desc": "Se aplica una extensión sobre cada pestaña natural, logrando un resultado delicado, elegante y definido.", "cash": "42.000", "list": "46.200", "time": "120'", "best": False},
+            {"name": "Service Clásicas", "desc": "Se aplica una extensión sobre cada pestaña natural, logrando un resultado delicado, elegante y definido.", "cash": "40.000", "list": "44.000", "time": "90'", "best": False},
+            {"name": "Full Service Efecto Rimmel", "desc": "Un efecto natural, pero con un acabado similar al de la máscara de pestañas, brindando mayor longitud, curvatura y definición.", "cash": "44.000", "list": "48.400", "time": "120'", "best": False},
+            {"name": "Service Efecto Rimmel", "desc": "Un efecto natural, pero con un acabado similar al de la máscara de pestañas, brindando mayor longitud, curvatura y definición.", "cash": "43.000", "list": "47.300", "time": "90'", "best": False},
+            {"name": "Full Volumen", "desc": "Ideal para quienes buscan mayor volumen, intensidad y un aspecto más negro y marcado, especialmente en pestañas finas o delgadas.", "cash": "50.000", "list": "55.000", "time": "120'", "best": False},
+            {"name": "Service Volumen", "desc": "Ideal para quienes buscan mayor volumen, intensidad y un aspecto más negro y marcado, especialmente en pestañas finas o delgadas.", "cash": "48.000", "list": "52.800", "time": "120'", "best": False},
+            {"name": "Remoción", "cash": "17.000", "list": "18.700", "time": "20'", "best": False}
+        ]},
+        {"name": "Tecnológicas", "desc": "Una nueva tecnología de abanicos prearmados que, al aplicarse, se entrelazan generando un efecto de mayor cantidad y densidad. Permiten una aplicación más rápida y brindan una duración aproximada de 4 semanas.", "items": [
             {"name": "Full Tecnológicas 2D", "cash": "47.000", "list": "51.700", "time": "90'", "best": False},
             {"name": "Service Tecnológicas 2D", "cash": "45.000", "list": "49.500", "time": "90'", "best": False},
             {"name": "Full Tecnológicas 4D", "cash": "49.000", "list": "53.900", "time": "90'", "best": False},
@@ -69,13 +72,12 @@ data = [
             {"name": "Full Tecnológicas 5D", "cash": "52.000", "list": "57.200", "time": "120'", "best": False},
             {"name": "Service Tecnológicas 5D", "cash": "50.000", "list": "55.000", "time": "120'", "best": False},
             {"name": "Full Tecnológicas 6D", "cash": "55.000", "list": "60.500", "time": "120'", "best": False},
-            {"name": "Service Tecnológicas 6D", "cash": "53.000", "list": "58.300", "time": "120'", "best": False},
-            {"name": "Remoción", "cash": "17.000", "list": "18.700", "time": "20'", "best": False}
+            {"name": "Service Tecnológicas 6D", "cash": "53.000", "list": "58.300", "time": "120'", "best": False}
         ]},
         {"name": "Cejas", "items": [
             {"name": "Perfilado de Cejas", "cash": "18.000", "list": "19.800", "time": "30'", "best": False},
             {"name": "Perfilado de Cejas y Henna", "cash": "31.000", "list": "34.100", "time": "45'", "best": False},
-            {"name": "Laminado de Cejas y Perfilado", "cash": "35.000", "list": "38.500", "time": "60'", "best": False},
+            {"name": "Laminado de Cejas y Perfilado", "desc": "Ordena, direcciona y estiliza los pelitos de las cejas, logrando una apariencia más definida.", "cash": "35.000", "list": "38.500", "time": "60'", "best": False},
             {"name": "Laminado de Cejas y Perfilado + Henna", "cash": "42.000", "list": "46.200", "time": "60'", "best": False},
             {"name": "Microblading", "cash": "Consultar", "list": "", "time": "--", "best": False}
         ]},
@@ -271,11 +273,12 @@ for i, tab in enumerate(data):
                 html += "                            </div>\n"
             html += "                        </div><br>\n"
             continue
+        cat_desc = f'                        <p class="category-desc">{cat["desc"]}</p>\n' if cat.get("desc") else ''
         html += f"""                        <div class="category-header">
                             <h3>{cat["name"]}</h3>
                             <div class="line"></div>
                         </div>
-                        <div class="service-grid">
+{cat_desc}                        <div class="service-grid">
 """
         for item in cat["items"]:
             html += render_card(item)

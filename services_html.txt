@@ -706,39 +706,6 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Peeling de Verano</div>
-                                <div class="service-desc">Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.</div>
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$60.500 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Dermapen + Exoxomas</div>
-                                <div class="service-desc">Microneedling combinado con exoxomas para acompañar la renovación cutánea y mejorar la textura y luminosidad.</div>
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$66.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Higiene + Pulido de Espalda</div>
-                                <div class="service-desc">Higiene profunda y exfoliación para eliminar impurezas y mejorar la textura de la piel de la espalda. Incluye ozonoterapia.</div>
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 70'</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$66.000 <span>Lista</span></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
                                 <div class="service-name">Higiene Facial + Dermaplaning</div>
                                 <div class="service-desc">Exfoliación superficial con bisturí que elimina células muertas y vello fino, dejando la piel más suave, lisa y luminosa.</div>
                                 <div class="service-details-row">
@@ -761,35 +728,35 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Colagenina y Fillerina (1 Sesión)</div>
-                                
+                                <div class="service-name">Peeling de Verano</div>
+                                <div class="service-desc">Tratamiento de renovación superficial que ayuda a mejorar la textura, luminosidad y apariencia de manchas e imperfecciones.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$77.000 <span>Lista</span></div>
+                                        <div class="price-cash">$55.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$60.500 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Colagenina y Fillerina (2 Sesiones)</div>
-                                
+                                <div class="service-name">Dermapen + Activos Personalizados</div>
+                                <div class="service-desc">Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
+                                    <div class="service-duration"></div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$63.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$69.300 <span>Lista</span></div>
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$66.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Hidratación de Labios</div>
-                                <div class="service-desc">Tratamiento adicional para sumar a cualquiera de tus sesiones y aportar hidratación y suavidad a los labios.</div>
+                                <div class="service-name">Dermapen + Exoxomas</div>
+                                <div class="service-desc">Microneedling combinado con exoxomas para acompañar la renovación cutánea y mejorar la textura y luminosidad.</div>
                                 <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
+                                    <div class="service-duration"><i class="far fa-clock"></i> 90'</div>
                                     <div class="service-prices">
-                                        <div class="price-cash">$30.000 <span>Efectivo</span></div>
-                                        <div class="price-list">$33.000 <span>Lista</span></div>
+                                        <div class="price-cash">$60.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$66.000 <span>Lista</span></div>
                                     </div>
                                 </div>
                             </div>
@@ -805,10 +772,49 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Dermapen + Activos Personalizados</div>
-                                <div class="service-desc">Tratamiento adaptado a cada piel. Se seleccionan activos específicos para trabajar hidratación, manchas, oleosidad, luminosidad, textura y signos de envejecimiento.</div>
+                                <div class="service-name">Collagenina</div>
+                                <div class="service-desc">Tratamiento premium de acción reafirmante con colágeno suizo/italiano, orientado a mejorar la firmeza y elasticidad de la piel.</div>
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$77.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Fillerina</div>
+                                <div class="service-desc">Tratamiento rejuvenecedor a base de 12 ácidos hialurónicos, enfocado en mejorar la hidratación y apariencia de la piel.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"></div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$70.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$77.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="service-card">
+                                <div class="service-name">Hidratación de Labios</div>
+                                <div class="service-desc">Tratamiento adicional para sumar a cualquiera de tus sesiones y aportar hidratación y suavidad a los labios.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 30'</div>
+                                    <div class="service-prices">
+                                        <div class="price-cash">$30.000 <span>Efectivo</span></div>
+                                        <div class="price-list">$33.000 <span>Lista</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><br>
+                        <div class="category-header">
+                            <h3>Tratamientos Corporales</h3>
+                            <div class="line"></div>
+                        </div>
+                        <div class="service-grid">
+                            <div class="service-card">
+                                <div class="service-name">Higiene + Pulido de Espalda</div>
+                                <div class="service-desc">Higiene profunda y exfoliación para eliminar impurezas y mejorar la textura de la piel de la espalda. Incluye ozonoterapia.</div>
+                                <div class="service-details-row">
+                                    <div class="service-duration"><i class="far fa-clock"></i> 70'</div>
                                     <div class="service-prices">
                                         <div class="price-cash">$60.000 <span>Efectivo</span></div>
                                         <div class="price-list">$66.000 <span>Lista</span></div>

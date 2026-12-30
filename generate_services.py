@@ -104,17 +104,23 @@ data = [
         ]}
     ]},
     {"tab": "masajes", "title": "Masajes", "categories": [
-        {"name": "Masajes y Relax", "items": [
-            {"name": "Descontracturante y Relajante", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
-            {"name": "Drenaje Linfático", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
-            {"name": "Masaje Premium (Descont. + Higiene Facial + Capilares)", "cash": "55.000", "list": "60.500", "time": "90'", "best": True},
-            {"name": "Ayurveda", "cash": "55.000", "list": "60.500", "time": "90'", "best": True},
-            {"name": "Strong", "cash": "55.000", "list": "60.500", "time": "60'", "best": False},
-            {"name": "Maderoterapia / Masajes Reductores", "cash": "40.000", "list": "44.000", "time": "60'", "best": False},
-            {"name": "Reflexología", "cash": "40.000", "list": "44.000", "time": "60'", "best": True},
-            {"name": "Masaje con Reiki", "cash": "55.000", "list": "60.500", "time": "90'", "best": True},
-            {"name": "Masaje Craneal y Piernas Cansadas", "cash": "40.000", "list": "44.000", "time": "45'", "best": False},
-            {"name": "Piedras Calientes", "cash": "45.000", "list": "49.500", "time": "60'", "best": True}
+        {"name": "Relajación y Desconexión", "items": [
+            {"name": "Masaje Relajante", "desc": "Ideal para reducir el estrés y la ansiedad, proporcionando una profunda sensación de relajación y bienestar general.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Reflexología", "desc": "Masaje de pies en el que, mediante la aplicación de presión sobre determinados puntos, buscamos generar relajación y alivio del estrés.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Masaje Craneal + Piernas Cansadas", "desc": "Ideal si buscás desconectar y relajarte profundamente, aliviando la sensación de cansancio y tensión acumulada.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Masaje con Piedras Calientes", "desc": "Gracias al uso de piedras volcánicas, ayuda a relajar profundamente los músculos, aliviar contracturas y mejorar la circulación.", "cash": "50.000", "list": "55.000", "time": "60'", "best": False},
+            {"name": "Masaje Premium", "desc": "Una sesión pensada para lograr el balance perfecto entre relajación y cuidado. Incluye 60 minutos de masajes descontracturantes + 30 minutos de una pequeña higiene facial + masajes capilares y faciales.", "cash": "60.000", "list": "66.000", "time": "90'", "best": True},
+            {"name": "Masaje Ayurveda", "desc": "A través de aceites tibios y movimientos suaves, buscamos calmar el sistema nervioso y lograr una profunda relajación.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
+            {"name": "Masaje con Reiki", "desc": "Una combinación ideal para relajar el cuerpo y equilibrar la energía. Incluye 60 minutos de masaje relajante + 30 minutos de Reiki.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False},
+            {"name": "Desconexión Total", "desc": "Una experiencia pensada para olvidarte de todo y regalarte un momento para vos. Libera tensiones, desconecta de la rutina y alcanza un estado de profunda relajación.", "cash": "60.000", "list": "66.000", "time": "90'", "best": False}
+        ]},
+        {"name": "Descontracturantes y Terapéuticos", "items": [
+            {"name": "Masaje Descontracturante", "desc": "Perfecto para aliviar contracturas y tensiones musculares acumuladas.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Masaje Strong", "desc": "Enfocado en trabajar áreas muy contracturadas mediante la aplicación de una presión más intensa sobre los tejidos profundos.", "cash": "60.000", "list": "66.000", "time": "60'", "best": False}
+        ]},
+        {"name": "Corporales y Estéticos", "items": [
+            {"name": "Drenaje Linfático", "desc": "Masaje suave y ligero que trabaja sobre el sistema circulatorio, ayudando a movilizar los líquidos del organismo y eliminar sustancias acumuladas.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False},
+            {"name": "Maderoterapia", "desc": "Masaje realizado con instrumentos de madera, ideal para trabajar la celulitis, tonificar el cuerpo y complementar los tratamientos corporales.", "cash": "44.000", "list": "48.400", "time": "60'", "best": False}
         ]}
     ]},
     {"tab": "holistico", "title": "Holístico & Extras", "categories": [

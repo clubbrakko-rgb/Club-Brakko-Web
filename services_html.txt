@@ -1222,17 +1222,6 @@
                             <div class="line"></div>
                         </div>
                         <div class="service-grid">
-                            <div class="service-card">
-                                <div class="service-name">Crio-Fraxis</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 30/07</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
                             <div class="service-card best-seller">
                                 <div class="service-name">HIFU 12D MAX</div>
                                 
@@ -1256,51 +1245,7 @@
                                 </div>
                             </div>
                             <div class="service-card">
-                                <div class="service-name">Radiofrecuencia Fraccionada</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Criolipolisis</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"><i class="far fa-clock"></i> 27/08</div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Liposonix</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Body Up</div>
-                                
-                                <div class="service-details-row">
-                                    <div class="service-duration"></div>
-                                    <div class="service-prices">
-                                        <div class="price-cash">Consultar <span></span></div>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="service-card">
-                                <div class="service-name">Vela Slim</div>
+                                <div class="service-name">Liposonix 18 Pro Max</div>
                                 
                                 <div class="service-details-row">
                                     <div class="service-duration"></div>
